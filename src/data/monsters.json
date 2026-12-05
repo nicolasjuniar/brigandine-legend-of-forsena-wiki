@@ -1,0 +1,1386 @@
+[
+  {
+    "slug": "angel",
+    "name": "Angel",
+    "family": "Angel",
+    "requirements": "None",
+    "runeCost": 85,
+    "spells": [
+      "Heal",
+      "Divine Ray"
+    ],
+    "move": "5/5",
+    "attacks": [
+      {
+        "name": "Cross Strike",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "Ground 100%, Sky 100%"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "arch-angel",
+    "name": "Arch Angel",
+    "family": "Angel",
+    "requirements": "Level 10 Angel",
+    "runeCost": 100,
+    "spells": [
+      "Heal",
+      "Divine Ray",
+      "Halo",
+      "Holy Word"
+    ],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Cross Blitz",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "Ground 100%, Sky 100%"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "seraph",
+    "name": "Seraph",
+    "family": "Angel",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "lucifer",
+    "name": "Lucifer",
+    "family": "Angel",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "centaur",
+    "name": "Centaur",
+    "family": "Centaur",
+    "requirements": "None",
+    "runeCost": 35,
+    "spells": [],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Hunter Shot",
+        "range": "2 Hex Range",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "Ground 100%, Sky 100%"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "high-centaur",
+    "name": "High Centaur",
+    "family": "Centaur",
+    "requirements": "Level 10 Centaur",
+    "runeCost": 50,
+    "spells": [],
+    "move": "7/7",
+    "attacks": [
+      {
+        "name": "Killer Shot",
+        "range": "3 Hex Range",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "Ground 100%, Sky 100%"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "demon",
+    "name": "Demon",
+    "family": "Demon",
+    "requirements": "None",
+    "runeCost": 85,
+    "spells": [
+      "Curse",
+      "Venom"
+    ],
+    "move": "5/5",
+    "attacks": [
+      {
+        "name": "Evil Spike",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "100% Ground, 100% Sky"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "arch-demon",
+    "name": "Arch Demon",
+    "family": "Demon",
+    "requirements": "Level 10 Demon",
+    "runeCost": 100,
+    "spells": [
+      "Curse",
+      "Venom",
+      "Dimension",
+      "Weakness"
+    ],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Crime Spike",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "100% Ground, 100% Sky"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "satan",
+    "name": "Satan",
+    "family": "Demon",
+    "requirements": "Level 20 Arch Demon",
+    "runeCost": 120,
+    "spells": [
+      "Curse",
+      "Venom",
+      "Dimension",
+      "Weakness",
+      "Meteor Swarm",
+      "Necro Rebirth"
+    ],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Dark Pleasure",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "100% Ground, 100% Sky"
+      },
+      {
+        "name": "Nasty Needle",
+        "range": "2 Hex Range",
+        "ground": null,
+        "sky": null,
+        "mp": null,
+        "note": ""
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "lilith",
+    "name": "Lilith",
+    "family": "Demon",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "dragon",
+    "name": "Dragon",
+    "family": "Dragon",
+    "requirements": "None",
+    "runeCost": 75,
+    "spells": [],
+    "move": "4/4",
+    "attacks": [
+      {
+        "name": "Terror Jaw",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      },
+      {
+        "name": "Acid Breath",
+        "range": "3 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 40,
+        "note": "cannot use after move"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "red-dragon",
+    "name": "Red Dragon",
+    "family": "Dragon",
+    "requirements": "Level 10 Dragon",
+    "runeCost": 95,
+    "spells": [],
+    "move": "5/5",
+    "attacks": [
+      {
+        "name": "Burning Jaw",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      },
+      {
+        "name": "Fire Breath",
+        "range": "4 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 45,
+        "note": "cannot use after move"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "salamander",
+    "name": "Salamander",
+    "family": "Dragon",
+    "requirements": "Level 20 Fire Dragon",
+    "runeCost": 115,
+    "spells": [],
+    "move": "5/5",
+    "attacks": [
+      {
+        "name": "Burning Fang",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "100% Ground, 100% Sky"
+      },
+      {
+        "name": "Grand Flame",
+        "range": "5 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 55,
+        "note": "cannot use after move"
+      },
+      {
+        "name": "Dragon Roar",
+        "range": "1 Hex Circle",
+        "ground": null,
+        "sky": null,
+        "mp": 25,
+        "note": "attacks allies and enemies"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "white-dragon",
+    "name": "White Dragon",
+    "family": "Dragon",
+    "requirements": "Level 10 Dragon",
+    "runeCost": 100,
+    "spells": [],
+    "move": "5/5",
+    "attacks": [
+      {
+        "name": "Lightning Fang",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "100% Ground, 100% Sky"
+      },
+      {
+        "name": "Energy Bolt",
+        "range": "4 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 45,
+        "note": "cannot use after move"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "fafnir",
+    "name": "Fafnir",
+    "family": "Dragon",
+    "requirements": "Level 20 Ice Dragon",
+    "runeCost": 120,
+    "spells": [],
+    "move": "5/5",
+    "attacks": [
+      {
+        "name": "Lustral Fang",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "100% Ground, 100% Sky"
+      },
+      {
+        "name": "Photon",
+        "range": "5 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 55,
+        "note": "cannot use after move"
+      },
+      {
+        "name": "Dragon Roar",
+        "range": "1 Hex Circle",
+        "ground": null,
+        "sky": null,
+        "mp": 25,
+        "note": "attacks allies and enemies"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "ghoul",
+    "name": "Ghoul",
+    "family": "Ghoul",
+    "requirements": "None",
+    "runeCost": 15,
+    "spells": [],
+    "move": "4/6",
+    "attacks": [
+      {
+        "name": "Necro Eater",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "vampire",
+    "name": "Vampire",
+    "family": "Ghoul",
+    "requirements": "Level 10 Ghoul",
+    "runeCost": 30,
+    "spells": [],
+    "move": "4/6",
+    "attacks": [
+      {
+        "name": "Life Drain",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      }
+    ],
+    "special": [
+      "HP Recovery 5%"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "vampire-lord",
+    "name": "Vampire Lord",
+    "family": "Ghoul",
+    "requirements": "Level 20 Vampire",
+    "runeCost": 70,
+    "spells": [
+      "Necro Rebirth",
+      "Weakness"
+    ],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Life Drain",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "100% Ground, 100% Sky"
+      },
+      {
+        "name": "Bat Attack",
+        "range": "2 Hex Range",
+        "ground": null,
+        "sky": null,
+        "mp": null,
+        "note": ""
+      }
+    ],
+    "special": [
+      "HP Recovery 10%"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "giant",
+    "name": "Giant",
+    "family": "Giant",
+    "requirements": "None",
+    "runeCost": 55,
+    "spells": [],
+    "move": null,
+    "attacks": [
+      {
+        "name": "Power Fist",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "Ground 100%, Sky 80%"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "titan",
+    "name": "Titan",
+    "family": "Giant",
+    "requirements": "Level 10 Giant",
+    "runeCost": 75,
+    "spells": [],
+    "move": "4/4",
+    "attacks": [
+      {
+        "name": "Hyper Fist",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "Ground 100%, Sky 80%"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "thor",
+    "name": "Thor",
+    "family": "Giant",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "gigas",
+    "name": "Gigas",
+    "family": "Giant",
+    "requirements": "Level 10 Giant",
+    "runeCost": 75,
+    "spells": [],
+    "move": "4/4",
+    "attacks": [
+      {
+        "name": "Heavy Fist",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "Ground 100%, Sky 80%"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "loki",
+    "name": "Loki",
+    "family": "Giant",
+    "requirements": "Level 10 Gigas, Wisdom Seed (Item)",
+    "runeCost": 75,
+    "spells": [
+      "Meteor Doom",
+      "Dimension"
+    ],
+    "move": "5/5",
+    "attacks": [
+      {
+        "name": "Megaton",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "clay-golem",
+    "name": "Clay Golem",
+    "family": "Golem",
+    "requirements": "None",
+    "runeCost": 45,
+    "spells": [],
+    "move": "3/3",
+    "attacks": [
+      {
+        "name": "Golem Fist",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "Ground 100%, Sky 80%"
+      }
+    ],
+    "special": [
+      "Immune to Stoning",
+      "Poison",
+      "Paralyze",
+      "Charm",
+      "and Silence"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "stone-golem",
+    "name": "Stone Golem",
+    "family": "Golem",
+    "requirements": "Level 10 Clay Golem",
+    "runeCost": 60,
+    "spells": [],
+    "move": "4/4",
+    "attacks": [
+      {
+        "name": "Stone Fist",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "Ground 100%, Sky 80%"
+      },
+      {
+        "name": "Rock Throw",
+        "range": "2 Hex Range",
+        "ground": null,
+        "sky": null,
+        "mp": null,
+        "note": "cannot use after moving."
+      }
+    ],
+    "special": [
+      "Immune to Stoning",
+      "Poison",
+      "Paralyze",
+      "Charm",
+      "and Silence"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "bronze-golem",
+    "name": "Bronze Golem",
+    "family": "Golem",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "talos",
+    "name": "Talos",
+    "family": "Golem",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "gryphon",
+    "name": "Gryphon",
+    "family": "Gryphon",
+    "requirements": "None",
+    "runeCost": 55,
+    "spells": [],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Beak Attack",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "holygriff",
+    "name": "Holygriff",
+    "family": "Gryphon",
+    "requirements": "Level 10 Gryphon",
+    "runeCost": 80,
+    "spells": [],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Snap Beak",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      },
+      {
+        "name": "Feather Storm",
+        "range": "2 Hex Range (Cannot use if moving)",
+        "ground": null,
+        "sky": null,
+        "mp": null,
+        "note": ""
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "hell-hound",
+    "name": "Hell Hound",
+    "family": "Hound",
+    "requirements": "None",
+    "runeCost": 35,
+    "spells": [],
+    "move": "5/7",
+    "attacks": [
+      {
+        "name": "Hell Fang",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      },
+      {
+        "name": "Hell Fire",
+        "range": "2 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 40,
+        "note": "Cannot use after move"
+      }
+    ],
+    "special": [
+      "Hit & Away"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "fenrir",
+    "name": "Fenrir",
+    "family": "Hound",
+    "requirements": "None",
+    "runeCost": 50,
+    "spells": [],
+    "move": "5/8",
+    "attacks": [
+      {
+        "name": "Ruin Fang",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      },
+      {
+        "name": "Inferno",
+        "range": "3 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 45,
+        "note": "Cannot use after move"
+      }
+    ],
+    "special": [
+      "Hit & Away"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "hydra",
+    "name": "Hydra",
+    "family": "Hydra",
+    "requirements": "None",
+    "runeCost": 80,
+    "spells": [],
+    "move": "3/6",
+    "attacks": [
+      {
+        "name": "Freezing Spiral",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      },
+      {
+        "name": "Ice Breath",
+        "range": "4 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 45,
+        "note": "Cannot use after move"
+      }
+    ],
+    "special": [
+      "Aqua Recovery 5%"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "tiamat",
+    "name": "Tiamat",
+    "family": "Hydra",
+    "requirements": "Level 10 Hydra",
+    "runeCost": 110,
+    "spells": [],
+    "move": "3/7",
+    "attacks": [
+      {
+        "name": "Ruinous Spiral",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      },
+      {
+        "name": "Death Breath",
+        "range": "5 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 50,
+        "note": "Cannot use after move"
+      },
+      {
+        "name": "Dragon Roar",
+        "range": "1 Hex Circle",
+        "ground": null,
+        "sky": null,
+        "mp": 25,
+        "note": "attacks allies and enemies"
+      }
+    ],
+    "special": [
+      "Aqua Recovery 5%"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "jinn",
+    "name": "Jinn",
+    "family": "Jinn",
+    "requirements": "None",
+    "runeCost": 30,
+    "spells": [],
+    "move": "5/5",
+    "attacks": [
+      {
+        "name": "Air Storm",
+        "range": "2 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 40,
+        "note": ""
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "djinni",
+    "name": "Djinni",
+    "family": "Jinn",
+    "requirements": "Level 10 Jinn",
+    "runeCost": 45,
+    "spells": [],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Ray Storm",
+        "range": "3 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 50,
+        "note": ""
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "efreeti",
+    "name": "Efreeti",
+    "family": "Jinn",
+    "requirements": "Level 10 Jinn",
+    "runeCost": 45,
+    "spells": [],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Fire Storm",
+        "range": "3 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 50,
+        "note": ""
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "marid",
+    "name": "Marid",
+    "family": "Jinn",
+    "requirements": "Level 10 Jinn",
+    "runeCost": 45,
+    "spells": [],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Water Storm",
+        "range": "3 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 50,
+        "note": ""
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "dao",
+    "name": "Dao",
+    "family": "Jinn",
+    "requirements": "Level 10 Jinn",
+    "runeCost": 45,
+    "spells": [],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Rotten Storm",
+        "range": "3 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 50,
+        "note": ""
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "lizard-man",
+    "name": "Lizard Man",
+    "family": "Lizard Man",
+    "requirements": "None",
+    "runeCost": 30,
+    "spells": [],
+    "move": "4/4",
+    "attacks": [
+      {
+        "name": "Lefty Axe",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "Ground 100%, Sky 80%"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "lizard-guard",
+    "name": "Lizard Guard",
+    "family": "Lizard Man",
+    "requirements": "None",
+    "runeCost": 45,
+    "spells": [],
+    "move": "5/5",
+    "attacks": [
+      {
+        "name": "Guard Axe",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "Ground 100%, Sky 80%"
+      },
+      {
+        "name": "Poison Breath",
+        "range": "2 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 30,
+        "note": "cannot use after moving."
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "mandrake",
+    "name": "Mandrake",
+    "family": "Mandrake",
+    "requirements": "None",
+    "runeCost": 35,
+    "spells": [],
+    "move": "3/6",
+    "attacks": [
+      {
+        "name": "Tentacle Snap",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "can Paralyze, 100% Ground, 100% Sky"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "man-eater",
+    "name": "Man-Eater",
+    "family": "Mandrake",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "merman",
+    "name": "Merman",
+    "family": "Merman",
+    "requirements": "None",
+    "runeCost": 25,
+    "spells": [],
+    "move": "3/6",
+    "attacks": [
+      {
+        "name": "Splash Arch",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "100% Ground, 80% Sky"
+      }
+    ],
+    "special": [
+      "Aqua Recovery 5%",
+      "Aqua Attack +20%"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "triton",
+    "name": "Triton",
+    "family": "Merman",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "poseidon",
+    "name": "Poseidon",
+    "family": "Merman",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "pixie",
+    "name": "Pixie",
+    "family": "Pixie",
+    "requirements": "None",
+    "runeCost": 30,
+    "spells": [
+      "Protect",
+      "Silent"
+    ],
+    "move": "5/5",
+    "attacks": [
+      {
+        "name": "Stick Tap",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "100% Ground, 100% Sky"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "fairy",
+    "name": "Fairy",
+    "family": "Pixie",
+    "requirements": "Level 10 Pixie",
+    "runeCost": 45,
+    "spells": [
+      "Protect",
+      "Silent",
+      "Paralyze",
+      "React"
+    ],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Magical Stick",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "100% Ground, 100% Sky"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "roc",
+    "name": "Roc",
+    "family": "Roc",
+    "requirements": "None",
+    "runeCost": 70,
+    "spells": [],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Solid Claw",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "can Stone, Ground 100%, Sky 80%"
+      },
+      {
+        "name": "Cry Bird",
+        "range": "2 Hex Circle",
+        "ground": null,
+        "sky": null,
+        "mp": 60,
+        "note": "effects allies and enemies."
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "phoenix",
+    "name": "Phoenix",
+    "family": "Roc",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "scorpion",
+    "name": "Scorpion",
+    "family": "Scorpion",
+    "requirements": "None",
+    "runeCost": 20,
+    "spells": [],
+    "move": "3/5",
+    "attacks": [
+      {
+        "name": "Poison Tail",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "80%",
+        "mp": null,
+        "note": "can poison, Ground 100%, Sky 80%"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "death-needle",
+    "name": "Death Needle",
+    "family": "Scorpion",
+    "requirements": "None",
+    "runeCost": null,
+    "spells": [],
+    "move": null,
+    "attacks": [],
+    "special": [],
+    "notes": "Data not recorded in the source FAQ."
+  },
+  {
+    "slug": "unicorn",
+    "name": "Unicorn",
+    "family": "Unicorn",
+    "requirements": "None",
+    "runeCost": 40,
+    "spells": [
+      "Heal",
+      "Cure"
+    ],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Horn Attack",
+        "range": "1 Hex Close",
+        "ground": null,
+        "sky": null,
+        "mp": null,
+        "note": "Critical can knock enemy back 1 Hex, Ground 100%, Sky 80%"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "pegasus",
+    "name": "Pegasus",
+    "family": "Unicorn",
+    "requirements": "Level 10 Unicorn",
+    "runeCost": 55,
+    "spells": [
+      "Heal",
+      "Cure",
+      "Halo"
+    ],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Diving Horn",
+        "range": "1 Hex Close",
+        "ground": null,
+        "sky": null,
+        "mp": null,
+        "note": "Critical can knock enemy back 1 Hex, Ground 100%, Sky 80%"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "nightmare",
+    "name": "Nightmare",
+    "family": "Unicorn",
+    "requirements": "Level 10 Unicorn",
+    "runeCost": 55,
+    "spells": [
+      "Dimension",
+      "Weakness"
+    ],
+    "move": "7/7",
+    "attacks": [
+      {
+        "name": "Calamity Horn",
+        "range": "1 Hex Close",
+        "ground": null,
+        "sky": null,
+        "mp": null,
+        "note": "Critical can knock enemy back 1 Hex., Ground 100%, Sky 80%"
+      }
+    ],
+    "special": [],
+    "notes": ""
+  },
+  {
+    "slug": "wyvern",
+    "name": "Wyvern",
+    "family": "Wyvern",
+    "requirements": "None",
+    "runeCost": 60,
+    "spells": [],
+    "move": "7/7",
+    "attacks": [
+      {
+        "name": "Tail Whip",
+        "range": "1 Hex Close",
+        "ground": "80%",
+        "sky": "100%",
+        "mp": null,
+        "note": "80% Ground, 100% Sky"
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "couatl",
+    "name": "Couatl",
+    "family": "Wyvern",
+    "requirements": "Level 10 Wyvern",
+    "runeCost": 80,
+    "spells": [],
+    "move": "7/7",
+    "attacks": [
+      {
+        "name": "Tail Whip",
+        "range": "1 Hex Close",
+        "ground": "80%",
+        "sky": "100%",
+        "mp": null,
+        "note": "80% Ground, 100% Sky"
+      },
+      {
+        "name": "Dragon Roar",
+        "range": "1 Hex Circle",
+        "ground": null,
+        "sky": null,
+        "mp": 25,
+        "note": "attacks enemies and allies."
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  },
+  {
+    "slug": "bahamut",
+    "name": "Bahamut",
+    "family": "Wyvern",
+    "requirements": "Level 20 Couatl",
+    "runeCost": 110,
+    "spells": [],
+    "move": "6/6",
+    "attacks": [
+      {
+        "name": "Final Fang",
+        "range": "1 Hex Close",
+        "ground": "100%",
+        "sky": "100%",
+        "mp": null,
+        "note": "100% Ground, 100% Sky"
+      },
+      {
+        "name": "Dragon Roar",
+        "range": "1 Hex Circle",
+        "ground": null,
+        "sky": null,
+        "mp": 25,
+        "note": "attacks enemies and allies."
+      },
+      {
+        "name": "Final Breath",
+        "range": "5 Hex Stream",
+        "ground": null,
+        "sky": null,
+        "mp": 55,
+        "note": ""
+      }
+    ],
+    "special": [
+      "Flying"
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,429 @@
+[
+  {
+    "slug": "a-flower-girl-in-town-gives-the-knight-a",
+    "name": "A flower girl in town gives the Knight a",
+    "reward": "White Lily = INT increase Red Rose = STR increase Yellow Sunflower = AGI increase",
+    "conditions": "A flower girl in town gives the Knight a",
+    "notes": ""
+  },
+  {
+    "slug": "a-friendly-dwarf-in-forest-gives-your-knight-a",
+    "name": "A friendly Dwarf in Forest gives your Knight a",
+    "reward": "a) increases HP b) allows your Knight to understand animal speech which in turn leads you to an item",
+    "conditions": "A friendly Dwarf in Forest gives your Knight a",
+    "notes": ""
+  },
+  {
+    "slug": "while-visiting-a-bar-in-town-your-knight-runs",
+    "name": "While visiting a bar in town, your Knight runs",
+    "reward": "a) hates Rune Knights and loses to you in a fight, giving up an item in b) praises Rune Knigts and buys the house a drink (nothing gained)",
+    "conditions": "the process",
+    "notes": ""
+  },
+  {
+    "slug": "while-on-the-road-a-soothsayer-will-let-your",
+    "name": "While on the road, a soothsayer will let your",
+    "reward": "Chariot = HP increase Strength = STR increase World = Rune Power increase Magician = MP increase",
+    "conditions": "While on the road, a soothsayer will let your",
+    "notes": ""
+  },
+  {
+    "slug": "your-knight-takes-a-break-and-sleeps-in-an",
+    "name": "Your Knight takes a break and sleeps in an",
+    "reward": "find many ghosts fighting over some sort of item. When the ghosts notice the your Knight and the item!",
+    "conditions": "Your Knight takes a break and sleeps in an old castle. He/she will awaken to Knight, they'll try to attack, but disappear because of daylight, leaving just",
+    "notes": ""
+  },
+  {
+    "slug": "in-a-deep-valley-surrounded-by-cliffs-your-knight",
+    "name": "In a deep valley surrounded by cliffs, your Knight",
+    "reward": "a dragon. Sometimes the Knight will find an item in the dragon's footprint.",
+    "conditions": "In a deep valley surrounded by cliffs, your Knight will avoid being sighted by",
+    "notes": ""
+  },
+  {
+    "slug": "while-in-the-forest-your-knight-will-get-hungry",
+    "name": "While in the forest, your Knight will get hungry,",
+    "reward": "a) a viper, which poisons the Knight = 1 month recovery b) treasure (an item) as the rabbit has promised",
+    "conditions": "While in the forest, your Knight will get hungry, hunt, and catch a rabbit, which then talks its way out of dinner by telling the Knight where some treasure is hidden. Upon inspection of the hidden place, your Knight will either find:",
+    "notes": ""
+  },
+  {
+    "slug": "while-lost-in-a-forest-your-knight-will-run",
+    "name": "While lost in a forest, your Knight will run",
+    "reward": "a) curse your Knight: human by day, duck by night for one month b) thank your Knight with a kiss and an item",
+    "conditions": "While lost in a forest, your Knight will run across a strange fountain. The Knight will then toss in a coin for a safe journey and luck. A fairy will appear and either:",
+    "notes": ""
+  },
+  {
+    "slug": "your-thristy-knight-stops-by-a-fountain-for-a",
+    "name": "Your thristy Knight stops by a fountain for a",
+    "reward": "a) a hideous image appears in the water, but then disappears. The b) your Knight is knocked out by the water, but awakens to find that his/her AGI increased c) ?",
+    "conditions": "Knight leaves without taking a drink.",
+    "notes": ""
+  },
+  {
+    "slug": "your-knight-is-attracted-by-a-nice-scent-and",
+    "name": "Your Knight is attracted by a nice scent and",
+    "reward": "increased HP.",
+    "conditions": "Your Knight is attracted by a nice scent and follows it to a large kettle of honey. Upon drinking it a giant bee appears and your Knight leaves with",
+    "notes": ""
+  },
+  {
+    "slug": "while-questing-your-knight-gets-on-a-boat-which",
+    "name": "While questing, your Knight gets on a boat which",
+    "reward": "a) learns how to dance on water with fairies = AGI increase b) spends some time with some mysterious maidens = MP increase c) finds an old man merged with a tree whose tells a…",
+    "conditions": "While questing, your Knight gets on a boat which takes him/her to an island in the middle of the lake. On the island, your Knight:",
+    "notes": ""
+  },
+  {
+    "slug": "a-village-asks-your-knight-for-help-by-stopping",
+    "name": "A village asks your Knight for help by stopping",
+    "reward": "a) you lose concentration and the monster escapes b) the monster loses concentration and joins your army",
+    "conditions": "A village asks your Knight for help by stopping a bothersome monster. Your Knight engages the monster in a staring contest:",
+    "notes": ""
+  },
+  {
+    "slug": "your-knight-finds-shelter-from-the-rain-under-a",
+    "name": "Your Knight finds shelter from the rain under a",
+    "reward": "Knight with an item.",
+    "conditions": "Your Knight finds shelter from the rain under a tree. There, a girl is waiting for her lover. After hearing her story, she tells your Knight to look at a rainbow. The Knight then notices that she has disappeared leaving your",
+    "notes": ""
+  },
+  {
+    "slug": "as-your-knight-approaches-a-bridge-an-old-man",
+    "name": "As your Knight approaches a bridge, an old man",
+    "reward": "and soon a story follows. The story increases INT.",
+    "conditions": "As your Knight approaches a bridge, an old man warns the Knight of the danger,",
+    "notes": ""
+  },
+  {
+    "slug": "a-man-invites-your-knight-to-try-out-his",
+    "name": "A man invites your Knight to try out his",
+    "reward": "Knight leaves with sore arms, but increased STR.",
+    "conditions": "A man invites your Knight to try out his sandstone and grind. Don't accept his offer! Then again, you have no choice. Upon touching the sandstone, the Knight realizes it's cursed and the man leaves. After a week, it breaks and your",
+    "notes": ""
+  },
+  {
+    "slug": "your-knight-enters-a-strange-dark-cave-and-upon",
+    "name": "Your Knight enters a strange, dark cave and upon",
+    "reward": "a) falls into a pit trap and injures him or herself = 1 month recovery b) finds an item on an altar c) finds a lonely and sad monster which the Knight takes home d)…",
+    "conditions": "Your Knight enters a strange, dark cave and upon",
+    "notes": ""
+  },
+  {
+    "slug": "while-taking-a-drink-by-a-waterfall-a-water",
+    "name": "While taking a drink by a waterfall, a water",
+    "reward": "a) is startled by the Knight and disappears. Your Knight leaves. b) sings a song which increases either: 1) Rune Power 2) HP",
+    "conditions": "While taking a drink by a waterfall, a water",
+    "notes": ""
+  },
+  {
+    "slug": "your-knight-finds-the-eight-legged-beast-and-rides-it",
+    "name": "Your Knight finds the eight-legged beast and rides it.",
+    "reward": "Varies (stat boost, item, monster, or recruitment)",
+    "conditions": "Your Knight finds the eight-legged beast and rides it. It takes your Knight far and high, forcing your Knight to hold on tight. It then thanks your Knight for the trip, increasing the Knight's STR.",
+    "notes": ""
+  },
+  {
+    "slug": "at-some-ancient-ruins-in-order-to-receive-a",
+    "name": "At some ancient ruins, in order to receive a",
+    "reward": "a) retrieval of an item b) nothing because the Knight is unable to retrieve the item",
+    "conditions": "At some ancient ruins, in order to receive a blessing, the Knight must put his/her hand in the mouth of a figure. Doing so results in:",
+    "notes": ""
+  },
+  {
+    "slug": "at-a-forgotten-monument-there-is-a-tomb-in",
+    "name": "At a forgotten monument, there is a tomb in",
+    "reward": "Your Knight takes the item and leaves off with it. a) unfortunately, the item gets heavier and heavier, so your Knight returns the item to the tomb, returning home to find out he/she has malaria…",
+    "conditions": "At a forgotten monument, there is a tomb in the center with a decent item.",
+    "notes": ""
+  },
+  {
+    "slug": "your-knight-accompanies-a-merchant-travelling-on-the-same",
+    "name": "Your Knight accompanies a merchant travelling on the same",
+    "reward": "part, the merchant gives the Knight an item.",
+    "conditions": "Your Knight accompanies a merchant travelling on the same road. As the two",
+    "notes": ""
+  },
+  {
+    "slug": "in-a-foggy-forest-your-knight-will-run-across",
+    "name": "In a foggy forest, your Knight will run across",
+    "reward": "a) his/her INT increased b) his/her MP increased c) he/she have been robbed (you don't gain or lose anything)",
+    "conditions": "In a foggy forest, your Knight will run across a strange flower whose aroma knocks your Knight out. He/She awakens to find that:",
+    "notes": ""
+  },
+  {
+    "slug": "your-knight-explores-a-tall-abandoned-tower-while-in",
+    "name": "Your Knight explores a tall, abandoned tower. While in",
+    "reward": "a) your Knight runs across the \"Lost Text\". Upon reading it, it disintegrates, but increases INT b) there is an explosion which injures your Knight = 1 month recovery",
+    "conditions": "Your Knight explores a tall, abandoned tower. While in",
+    "notes": ""
+  },
+  {
+    "slug": "while-in-town-a-bard-will-sing-a-song",
+    "name": "While in town, a Bard will sing a song",
+    "reward": "Varies (stat boost, item, monster, or recruitment)",
+    "conditions": "While in town, a Bard will sing a song about your Knight. The song increases MP.",
+    "notes": ""
+  },
+  {
+    "slug": "on-the-road-your-knight-will-run-across-a",
+    "name": "On the road, your Knight will run across a",
+    "reward": "a) is poison which knocks out your Knight = 1 month recovery b) increases AGI",
+    "conditions": "On the road, your Knight will run across a bottle full of liquid and a sign, \"Free drink!\". The drink: ***************",
+    "notes": ""
+  },
+  {
+    "slug": "special-character-quests-possible-spoilers",
+    "name": "Special Character Quests (possible spoilers)",
+    "reward": "Varies (stat boost, item, monster, or recruitment)",
+    "conditions": "Special Character Quests (possible spoilers)",
+    "notes": ""
+  },
+  {
+    "slug": "rune-knights-name-starting-affiliation",
+    "name": "Rune Knight's Name (Starting affiliation)",
+    "reward": "Varies (stat boost, item, monster, or recruitment)",
+    "conditions": "Quest description",
+    "notes": ""
+  },
+  {
+    "slug": "lucia-iscalio",
+    "name": "Lucia (Iscalio)",
+    "reward": "Varies (stat boost, item, monster, or recruitment)",
+    "conditions": "Quest 1: She visits an injured boy who cannot walk because he was struck by an arrow. Quest 2: She visits the boy again, but this time finds the boy walking (kind of). She confesses that it was she who had fired that arrow, but the boy knew it all…",
+    "notes": ""
+  },
+  {
+    "slug": "loufal-new-almekia",
+    "name": "Loufal (New Almekia)",
+    "reward": "Varies (stat boost, item, monster, or recruitment)",
+    "conditions": "When Loufal reaches level 10 and changes to a Calvalier class, on his quest, he will return to his home and talk to his mother. She will give him his father's sword, the \"Mithril Sword\". (Well, that's the sword she gave me...)",
+    "notes": ""
+  },
+  {
+    "slug": "miguel-iscalio",
+    "name": "Miguel (Iscalio)",
+    "reward": "Varies (stat boost, item, monster, or recruitment)",
+    "conditions": "Miguel will return to his home and find a letter addressed to him, left by his brother Castor. It basically talks about the family situation, and how all three children are split up, but want to be a family again. No game gains, just story development.",
+    "notes": ""
+  },
+  {
+    "slug": "georg-none",
+    "name": "Georg (none)",
+    "reward": "to move on, so she makes him forget her and gives him, \"Rierre's Ring\".",
+    "conditions": "Having announced staying sober, he gets lost in a forest and finds a fountain of liquor. Though tempted, he is able to stay sober. It was a test set up by his deceased fiance, Rierre. Rierre's ghost and Georg chat. Rierre wants Georg",
+    "notes": ""
+  },
+  {
+    "slug": "hyude-none",
+    "name": "Hyude (none)",
+    "reward": "Varies (stat boost, item, monster, or recruitment)",
+    "conditions": "Month 1: Hyude gets lost, runs out of food, and is exhausted to the point of death. Luckily some elves find him and nurse him back to health. The female elf, Peryner, and Hyude fall in love and he spends some time with her. Month 2: Report of a human…",
+    "notes": ""
+  },
+  {
+    "slug": "millia-caerleon",
+    "name": "Millia (Caerleon)",
+    "reward": "Millia will recruit Eloute (Level 11 Samurai) into King Cai's army.",
+    "conditions": "Millia (Caerleon)",
+    "notes": ""
+  },
+  {
+    "slug": "millia-and-eloute-caerleon",
+    "name": "Millia and Eloute (Caerleon)",
+    "reward": "Both will visit their friend Gush and recruit him as well (Level 11 Monk). Millia takes the two guys to her friend Lecarra (Level 16 Mystic) who joins",
+    "conditions": "Millia, Eloute, and Gush (Caerleon): for fun (to tease the guys).",
+    "notes": ""
+  },
+  {
+    "slug": "mira-and-millet-esgares",
+    "name": "Mira and Millet (Esgares)",
+    "reward": "Millia (Caerleon) joins during the second month. Morholt (Norgard) joins during the ? month. Rain (NSA) joins a short period after Mira and Millet joins. Carmine (NSA) joins a short period after Mira and Millet…",
+    "conditions": "Month 1: Both return to a village close to their hometown to pay their respects to to their deceased parents and to visit their nanny. Unfortunately, they run into trouble and face a Salamander which mortally wounds Mira. The peope of the village do not help because of an old…",
+    "notes": ""
+  },
+  {
+    "slug": "cortina",
+    "name": "Cortina",
+    "reward": "Recruits Cortina",
+    "conditions": "from 6th month year 215, 1/6 chance",
+    "notes": ""
+  },
+  {
+    "slug": "hyude",
+    "name": "Hyude",
+    "reward": "Recruits Hyude",
+    "conditions": "from 3rd month year 216, 1/6 chance",
+    "notes": ""
+  },
+  {
+    "slug": "limlight",
+    "name": "Limlight",
+    "reward": "Recruits Limlight",
+    "conditions": "send Hyude to quest, 1/6 chance",
+    "notes": ""
+  },
+  {
+    "slug": "dogal",
+    "name": "Dogal",
+    "reward": "Recruits Dogal",
+    "conditions": "from 10th month year 216, 1/6 chance",
+    "notes": ""
+  },
+  {
+    "slug": "cathleen-and-klauques",
+    "name": "Cathleen & Klauques",
+    "reward": "Recruits Cathleen & Klauques",
+    "conditions": "from 6th month year 217,",
+    "notes": ""
+  },
+  {
+    "slug": "layoneil",
+    "name": "Layoneil",
+    "reward": "Recruits Layoneil",
+    "conditions": "from 2nd month year 218, 1/6 chance",
+    "notes": ""
+  },
+  {
+    "slug": "balder",
+    "name": "Balder",
+    "reward": "Recruits Balder",
+    "conditions": "from 10th month year 218, 1/6 chance",
+    "notes": ""
+  },
+  {
+    "slug": "shiraha",
+    "name": "Shiraha",
+    "reward": "Recruits Shiraha",
+    "conditions": "Esgares is destroyed, 1/6 chance",
+    "notes": ""
+  },
+  {
+    "slug": "mira-and-millet",
+    "name": "Mira & Millet",
+    "reward": "Recruits Mira & Millet",
+    "conditions": "Esgares is destroyed, 1/6 chance",
+    "notes": ""
+  },
+  {
+    "slug": "rain",
+    "name": "Rain",
+    "reward": "Recruits Rain",
+    "conditions": "Esgares is destroyed, Mira & Millet in",
+    "notes": ""
+  },
+  {
+    "slug": "rangunius",
+    "name": "Rangunius",
+    "reward": "Recruits Rangunius",
+    "conditions": "send Rain to quest, 1/6 chance",
+    "notes": ""
+  },
+  {
+    "slug": "schutleis",
+    "name": "Schutleis",
+    "reward": "Recruits Schutleis",
+    "conditions": "The first country to capture a castle",
+    "notes": ""
+  },
+  {
+    "slug": "the-rand-family",
+    "name": "The Rand family",
+    "reward": "Recruits The Rand family",
+    "conditions": "They are Miguel from Iscalio, Liguel from",
+    "notes": ""
+  },
+  {
+    "slug": "glauze",
+    "name": "Glauze",
+    "reward": "Recruits Glauze",
+    "conditions": "From 5th month year 215,",
+    "notes": ""
+  },
+  {
+    "slug": "alsace",
+    "name": "Alsace",
+    "reward": "Recruits Alsace",
+    "conditions": "From 1st month year 216,",
+    "notes": ""
+  },
+  {
+    "slug": "halley",
+    "name": "Halley",
+    "reward": "Recruits Halley",
+    "conditions": "Have at least 14 castles. She'll leave",
+    "notes": ""
+  },
+  {
+    "slug": "morholt",
+    "name": "Morholt",
+    "reward": "Recruits Morholt",
+    "conditions": "Automatically join in 5th month year 215.",
+    "notes": ""
+  },
+  {
+    "slug": "luintail",
+    "name": "Luintail",
+    "reward": "Recruits Luintail",
+    "conditions": "Have at least 8 castles.",
+    "notes": ""
+  },
+  {
+    "slug": "millia",
+    "name": "Millia",
+    "reward": "Recruits Millia",
+    "conditions": "From 6th month year 215,",
+    "notes": ""
+  },
+  {
+    "slug": "eloute",
+    "name": "Eloute",
+    "reward": "Recruits Eloute",
+    "conditions": "Millia has joined for at least",
+    "notes": ""
+  },
+  {
+    "slug": "gush",
+    "name": "Gush",
+    "reward": "Recruits Gush",
+    "conditions": "Eloute has joined for at least",
+    "notes": ""
+  },
+  {
+    "slug": "lecarra",
+    "name": "Lecarra",
+    "reward": "Recruits Lecarra",
+    "conditions": "Gush has joined for at least 3 months,",
+    "notes": ""
+  },
+  {
+    "slug": "baleen-and-galowand",
+    "name": "Baleen & Galowand",
+    "reward": "Recruits Baleen & Galowand",
+    "conditions": "From 5th month year 215,",
+    "notes": ""
+  },
+  {
+    "slug": "georg",
+    "name": "Georg",
+    "reward": "Recruits Georg",
+    "conditions": "From 9th month year 215, send a knight to do quest,",
+    "notes": ""
+  },
+  {
+    "slug": "shred",
+    "name": "Shred",
+    "reward": "Recruits Shred",
+    "conditions": "- You must not lose Logres until the time you reduce your castle numbers to at most 2. - Then anytime the enemy capture Logres, Shred will join your army.",
+    "notes": ""
+  },
+  {
+    "slug": "new-almekia",
+    "name": "New Almekia",
+    "reward": "Recruits New Almekia",
+    "conditions": "Maximum knight numbers = 15 + 16 + 14 =45: the highest knight numbers in this game. I spent time to achieve it, here's my save file: http://www.megaupload.com/?d=MEIGLUS2",
+    "notes": ""
+  }
+]

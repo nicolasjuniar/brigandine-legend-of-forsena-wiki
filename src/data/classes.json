@@ -1,0 +1,1308 @@
+[
+  {
+    "slug": "fighter",
+    "name": "Fighter",
+    "gender": "Male",
+    "tier": 1,
+    "elements": [],
+    "attacks": [
+      "Fighter Blade",
+      "Power Strike"
+    ],
+    "spells": [],
+    "classChanges": [
+      "Berserker",
+      "Cavalier",
+      "Samurai"
+    ],
+    "baseAtk": 65,
+    "baseDef": 95,
+    "growth": {
+      "hp": "8-12",
+      "mp": "2-4",
+      "str": "1-2",
+      "int": "0-1",
+      "agi": "0-2"
+    },
+    "comments": "Fighters are the basic male Knights."
+  },
+  {
+    "slug": "barbarian",
+    "name": "Barbarian",
+    "gender": "Male",
+    "tier": 1,
+    "elements": [],
+    "attacks": [],
+    "spells": [],
+    "classChanges": [
+      "Berserker",
+      "Cavalier",
+      "Samurai"
+    ],
+    "baseAtk": 70,
+    "baseDef": 85,
+    "growth": {
+      "hp": "12-16",
+      "mp": "0-2",
+      "str": "1-2",
+      "int": "0-1",
+      "agi": "0-2"
+    },
+    "comments": "Barbarians are Fighters with more ATK and less DEF."
+  },
+  {
+    "slug": "priest",
+    "name": "Priest",
+    "gender": "Male",
+    "tier": 1,
+    "elements": [
+      "White"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Cure"
+    ],
+    "classChanges": [
+      "Monk",
+      "Bishop"
+    ],
+    "baseAtk": 60,
+    "baseDef": 85,
+    "growth": {
+      "hp": "8-12",
+      "mp": "4-6",
+      "str": "0-2",
+      "int": "0-2",
+      "agi": "0-2"
+    },
+    "comments": "Priests are the basis for the male healing classes."
+  },
+  {
+    "slug": "ranger",
+    "name": "Ranger",
+    "gender": "Male",
+    "tier": 1,
+    "elements": [],
+    "attacks": [],
+    "spells": [],
+    "classChanges": [
+      "Grappler"
+    ],
+    "baseAtk": 65,
+    "baseDef": 90,
+    "growth": {
+      "hp": "12-16",
+      "mp": "0-2",
+      "str": "1-2",
+      "int": "0-1",
+      "agi": "1-2"
+    },
+    "comments": "Rangers are pretty wussy at first, but stick with them."
+  },
+  {
+    "slug": "mage",
+    "name": "Mage",
+    "gender": "Male",
+    "tier": 1,
+    "elements": [
+      "Red"
+    ],
+    "attacks": [],
+    "spells": [
+      "Flame",
+      "Geno-Flame",
+      "Thunder",
+      "Power"
+    ],
+    "classChanges": [
+      "Druid",
+      "Sorcerer"
+    ],
+    "baseAtk": 50,
+    "baseDef": 75,
+    "growth": {
+      "hp": "4-8",
+      "mp": "4-8",
+      "str": "0-1",
+      "int": "1-2",
+      "agi": "0-2"
+    },
+    "comments": "Mages are the basic male offensive magic class."
+  },
+  {
+    "slug": "bishop",
+    "name": "Bishop",
+    "gender": "Male",
+    "tier": 2,
+    "elements": [
+      "White"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Area Heal",
+      "Cure",
+      "Halo",
+      "Divine Ray"
+    ],
+    "classChanges": [
+      "Cardinal"
+    ],
+    "baseAtk": 65,
+    "baseDef": 90,
+    "growth": {
+      "hp": "8-12",
+      "mp": "4-6",
+      "str": "0-2",
+      "int": "1-2",
+      "agi": "0-2"
+    },
+    "comments": "The Bishop upgrade gives a big boost in usefulness."
+  },
+  {
+    "slug": "sorcerer",
+    "name": "Sorcerer",
+    "gender": "Male",
+    "tier": 2,
+    "elements": [
+      "Red",
+      "Blue"
+    ],
+    "attacks": [],
+    "spells": [
+      "Flame",
+      "Geno-Flame",
+      "Thunder",
+      "Exa-Blast",
+      "Power",
+      "Frost",
+      "Fog"
+    ],
+    "classChanges": [
+      "Wizard"
+    ],
+    "baseAtk": 55,
+    "baseDef": 80,
+    "growth": {
+      "hp": "8-12",
+      "mp": "6-8",
+      "str": "0-1",
+      "int": "1-2",
+      "agi": "0-2"
+    },
+    "comments": "Sorcerers have a large variety of spells."
+  },
+  {
+    "slug": "druid",
+    "name": "Druid",
+    "gender": "Male",
+    "tier": 2,
+    "elements": [
+      "Red",
+      "Black"
+    ],
+    "attacks": [],
+    "spells": [
+      "Venom",
+      "Curse",
+      "Weakness",
+      "Flame",
+      "Geno-Flame",
+      "Thunder",
+      "Power"
+    ],
+    "classChanges": [
+      "Necromancer"
+    ],
+    "baseAtk": 55,
+    "baseDef": 80,
+    "growth": {
+      "hp": "8-12",
+      "mp": "6-8",
+      "str": "0-1",
+      "int": "1-2",
+      "agi": "0-2"
+    },
+    "comments": "Druids can be more useful than Sorcerers in some cases."
+  },
+  {
+    "slug": "monk",
+    "name": "Monk",
+    "gender": "Male",
+    "tier": 2,
+    "elements": [
+      "White"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Cure"
+    ],
+    "classChanges": [
+      "Guardian",
+      "Special: Debar Knuckle may paralyze"
+    ],
+    "baseAtk": 70,
+    "baseDef": 95,
+    "growth": {
+      "hp": "12-16",
+      "mp": "2-4",
+      "str": "1-3",
+      "int": "0-2",
+      "agi": "1-2"
+    },
+    "comments": "Monks are slightly stronger than Bishops, but they don't become potent fighters until much later."
+  },
+  {
+    "slug": "cavalier",
+    "name": "Cavalier",
+    "gender": "Male",
+    "tier": 2,
+    "elements": [
+      "White"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal"
+    ],
+    "classChanges": [
+      "Paladin"
+    ],
+    "baseAtk": 70,
+    "baseDef": 105,
+    "growth": {
+      "hp": "8-12",
+      "mp": "4-6",
+      "str": "1-2",
+      "int": "0-2",
+      "agi": "0-2"
+    },
+    "comments": "Cavaliers get the Heal spell, as well as a White element."
+  },
+  {
+    "slug": "berserker",
+    "name": "Berserker",
+    "gender": "Male",
+    "tier": 2,
+    "elements": [
+      "Black"
+    ],
+    "attacks": [],
+    "spells": [],
+    "classChanges": [
+      "Avenger"
+    ],
+    "baseAtk": 80,
+    "baseDef": 95,
+    "growth": {
+      "hp": "12-16",
+      "mp": "0-2",
+      "str": "1-3",
+      "int": "0-1",
+      "agi": "0-2"
+    },
+    "comments": "Berserkers are stronger than Cavaliers, but they have much lower base defense."
+  },
+  {
+    "slug": "samurai",
+    "name": "Samurai",
+    "gender": "Male",
+    "tier": 2,
+    "elements": [],
+    "attacks": [],
+    "spells": [
+      "Iai Slash (40 MP)"
+    ],
+    "classChanges": [
+      "Shogun"
+    ],
+    "baseAtk": 75,
+    "baseDef": 100,
+    "growth": {
+      "hp": "8-12",
+      "mp": "2-4",
+      "str": "1-2",
+      "int": "0-2",
+      "agi": "1-2"
+    },
+    "comments": "Samurais are always a good class to change to if you can't choose between a Cavalier and a Berserker."
+  },
+  {
+    "slug": "grappler",
+    "name": "Grappler",
+    "gender": "Male",
+    "tier": 2,
+    "elements": [],
+    "attacks": [],
+    "spells": [],
+    "classChanges": [],
+    "baseAtk": 75,
+    "baseDef": 95,
+    "growth": {
+      "hp": "12-16",
+      "mp": "0-2",
+      "str": "1-3",
+      "int": "0-1",
+      "agi": "1-2"
+    },
+    "comments": "Grapplers are pretty good Knights."
+  },
+  {
+    "slug": "cardinal",
+    "name": "Cardinal",
+    "gender": "Male",
+    "tier": 3,
+    "elements": [
+      "White",
+      "Blue"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Area Heal",
+      "Cure",
+      "Halo",
+      "Divine Ray",
+      "Holy Word",
+      "Flight",
+      "Charm"
+    ],
+    "classChanges": [],
+    "baseAtk": 70,
+    "baseDef": 95,
+    "growth": {
+      "hp": "8-12",
+      "mp": "4-6",
+      "str": "1-2",
+      "int": "1-3",
+      "agi": "0-2"
+    },
+    "comments": "Cardinals are the final step on the Priest/Bishop path."
+  },
+  {
+    "slug": "wizard",
+    "name": "Wizard",
+    "gender": "Male",
+    "tier": 3,
+    "elements": [
+      "Red",
+      "Blue",
+      "Green"
+    ],
+    "attacks": [],
+    "spells": [
+      "Flame",
+      "Geno-Flame",
+      "Thunder",
+      "Geno-Thunder",
+      "Exa-Blast",
+      "Power",
+      "Frost",
+      "Geno-Frost",
+      "Fog",
+      "React"
+    ],
+    "classChanges": [],
+    "baseAtk": 60,
+    "baseDef": 85,
+    "growth": {
+      "hp": "8-12",
+      "mp": "8-10",
+      "str": "0-1",
+      "int": "1-3",
+      "agi": "0-2"
+    },
+    "comments": "Wizards are incredible magic units."
+  },
+  {
+    "slug": "necromancer",
+    "name": "Necromancer",
+    "gender": "Male",
+    "tier": 3,
+    "elements": [
+      "Black",
+      "Red"
+    ],
+    "attacks": [],
+    "spells": [
+      "Venom",
+      "Meteor Doom",
+      "Curse",
+      "Dimension",
+      "Weakness",
+      "Necro Rebirth",
+      "Flame",
+      "Geno-Flame",
+      "Thunder",
+      "Power"
+    ],
+    "classChanges": [],
+    "baseAtk": 60,
+    "baseDef": 85,
+    "growth": {
+      "hp": "8-12",
+      "mp": "8-10",
+      "str": "0-1",
+      "int": "2-3",
+      "agi": "0-1"
+    },
+    "comments": "Necromancers are very powerful."
+  },
+  {
+    "slug": "shogun",
+    "name": "Shogun",
+    "gender": "Male",
+    "tier": 3,
+    "elements": [],
+    "attacks": [],
+    "spells": [
+      "Iai Slash (45 MP)"
+    ],
+    "classChanges": [],
+    "baseAtk": 85,
+    "baseDef": 105,
+    "growth": {
+      "hp": "8-12",
+      "mp": "2-4",
+      "str": "1-3",
+      "int": "0-2",
+      "agi": "1-2"
+    },
+    "comments": "Shoguns almost never miss (+20% Hit Rate), making them good candidates for fighting more evasive flying units."
+  },
+  {
+    "slug": "avenger",
+    "name": "Avenger",
+    "gender": "Male",
+    "tier": 3,
+    "elements": [
+      "Black"
+    ],
+    "attacks": [],
+    "spells": [
+      "Curse",
+      "Weakness"
+    ],
+    "classChanges": [],
+    "baseAtk": 85,
+    "baseDef": 105,
+    "growth": {
+      "hp": "12-16",
+      "mp": "2-4",
+      "str": "1-3",
+      "int": "0-2",
+      "agi": "0-2"
+    },
+    "comments": "Avengers are probably the strongest physical class in the game, except Champions."
+  },
+  {
+    "slug": "paladin",
+    "name": "Paladin",
+    "gender": "Male",
+    "tier": 3,
+    "elements": [
+      "White"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Cure",
+      "Holy Word"
+    ],
+    "classChanges": [],
+    "baseAtk": 80,
+    "baseDef": 110,
+    "growth": {
+      "hp": "12-16",
+      "mp": "4-6",
+      "str": "1-2",
+      "int": "0-2",
+      "agi": "0-2"
+    },
+    "comments": "Paladins get better DEF, blah, blah, blah."
+  },
+  {
+    "slug": "guardian",
+    "name": "Guardian",
+    "gender": "Male",
+    "tier": 3,
+    "elements": [
+      "White"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Area Heal",
+      "Cure",
+      "Halo"
+    ],
+    "classChanges": [],
+    "baseAtk": 80,
+    "baseDef": 100,
+    "growth": {
+      "hp": "16-20",
+      "mp": "2-4",
+      "str": "1-3",
+      "int": "1-2",
+      "agi": "1-2"
+    },
+    "comments": "Guardians don't really get that much new."
+  },
+  {
+    "slug": "champion",
+    "name": "Champion",
+    "gender": "Male",
+    "tier": 3,
+    "elements": [],
+    "attacks": [],
+    "spells": [],
+    "classChanges": [],
+    "baseAtk": 85,
+    "baseDef": 100,
+    "growth": {
+      "hp": "16-20",
+      "mp": "0-2",
+      "str": "2-3",
+      "int": "0-1",
+      "agi": "1-2"
+    },
+    "comments": "Champions are probably the best male physical class."
+  },
+  {
+    "slug": "scout",
+    "name": "Scout",
+    "gender": "Female",
+    "tier": 1,
+    "elements": [],
+    "attacks": [],
+    "spells": [],
+    "classChanges": [
+      "Archer",
+      "Lancer"
+    ],
+    "baseAtk": 65,
+    "baseDef": 90,
+    "growth": {
+      "hp": "8-12",
+      "mp": "2-4",
+      "str": "0-2",
+      "int": "0-1",
+      "agi": "1-2"
+    },
+    "comments": "Scouts are slightly stronger Centaurs with no elemental affiliation."
+  },
+  {
+    "slug": "enchantress",
+    "name": "Enchantress",
+    "gender": "Female",
+    "tier": 1,
+    "elements": [
+      "Blue"
+    ],
+    "attacks": [],
+    "spells": [
+      "Frost",
+      "Geno-Frost",
+      "Fog",
+      "Charm"
+    ],
+    "classChanges": [
+      "Sorceress",
+      "Mystic"
+    ],
+    "baseAtk": 50,
+    "baseDef": 75,
+    "growth": {
+      "hp": "4-8",
+      "mp": "4-6",
+      "str": "0-1",
+      "int": "1-2",
+      "agi": "0-2"
+    },
+    "comments": "Enchantresses are the basic female offensive magicians."
+  },
+  {
+    "slug": "cleric",
+    "name": "Cleric",
+    "gender": "Female",
+    "tier": 1,
+    "elements": [
+      "White"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Halo"
+    ],
+    "classChanges": [
+      "Lector",
+      "Mystic"
+    ],
+    "baseAtk": 60,
+    "baseDef": 85,
+    "growth": {
+      "hp": "8-12",
+      "mp": "4-6",
+      "str": "0-2",
+      "int": "0-2",
+      "agi": "0-2"
+    },
+    "comments": "Clerics are very weak."
+  },
+  {
+    "slug": "lector",
+    "name": "Lector",
+    "gender": "Female",
+    "tier": 2,
+    "elements": [
+      "White"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Area Heal",
+      "Cure",
+      "Halo",
+      "Holy Word"
+    ],
+    "classChanges": [
+      "Saint"
+    ],
+    "baseAtk": 65,
+    "baseDef": 90,
+    "growth": {
+      "hp": "8-12",
+      "mp": "4-6",
+      "str": "0-2",
+      "int": "1-2",
+      "agi": "0-2"
+    },
+    "comments": "Lectors are infinitely more useful than Clerics because of Holy Word."
+  },
+  {
+    "slug": "archer",
+    "name": "Archer",
+    "gender": "Female",
+    "tier": 2,
+    "elements": [
+      "Green"
+    ],
+    "attacks": [],
+    "spells": [
+      "Accel",
+      "Paralyze",
+      "Silent"
+    ],
+    "classChanges": [
+      "Artemis"
+    ],
+    "baseAtk": 70,
+    "baseDef": 95,
+    "growth": {
+      "hp": "8-12",
+      "mp": "2-4",
+      "str": "0-2",
+      "int": "0-1",
+      "agi": "1-3"
+    },
+    "comments": "Archers aren't exceptionally good offensive units, but they can attack from very long distances."
+  },
+  {
+    "slug": "lancer",
+    "name": "Lancer",
+    "gender": "Female",
+    "tier": 2,
+    "elements": [
+      "Blue"
+    ],
+    "attacks": [],
+    "spells": [
+      "Fog"
+    ],
+    "classChanges": [
+      "Valkyrie"
+    ],
+    "baseAtk": 75,
+    "baseDef": 100,
+    "growth": {
+      "hp": "8-12",
+      "mp": "2-4",
+      "str": "1-2",
+      "int": "0-1",
+      "agi": "1-2"
+    },
+    "comments": "Lancers are the only way for a female character to become a competent melee attacker."
+  },
+  {
+    "slug": "mystic",
+    "name": "Mystic",
+    "gender": "Female",
+    "tier": 2,
+    "elements": [
+      "White",
+      "Blue"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Halo",
+      "Frost",
+      "Geno-Frost",
+      "Flight",
+      "Fog",
+      "Charm"
+    ],
+    "classChanges": [
+      "Sage"
+    ],
+    "baseAtk": 65,
+    "baseDef": 80,
+    "growth": {
+      "hp": "8-12",
+      "mp": "6-8",
+      "str": "0-1",
+      "int": "1-2",
+      "agi": "0-2"
+    },
+    "comments": "Mystics are relatively useful, but they don't have much that the Enchantress doesn't."
+  },
+  {
+    "slug": "sorceress",
+    "name": "Sorceress",
+    "gender": "Female",
+    "tier": 2,
+    "elements": [
+      "Blue",
+      "Black"
+    ],
+    "attacks": [],
+    "spells": [
+      "Venom",
+      "Dimension",
+      "Frost",
+      "Geno-Frost",
+      "Fall Berg",
+      "Fog",
+      "Charm"
+    ],
+    "classChanges": [],
+    "baseAtk": 55,
+    "baseDef": 80,
+    "growth": {
+      "hp": "8-12",
+      "mp": "6-8",
+      "str": "0-1",
+      "int": "1-2",
+      "agi": "0-2"
+    },
+    "comments": "Sorceresses have a good spell set."
+  },
+  {
+    "slug": "valkyrie",
+    "name": "Valkyrie",
+    "gender": "Female",
+    "tier": 3,
+    "elements": [
+      "White",
+      "Blue"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Holy Word",
+      "Fog"
+    ],
+    "classChanges": [],
+    "baseAtk": 85,
+    "baseDef": 105,
+    "growth": {
+      "hp": "12-16",
+      "mp": "2-4",
+      "str": "1-2",
+      "int": "0-2",
+      "agi": "1-2"
+    },
+    "comments": "Valkyries are the best female warriors around."
+  },
+  {
+    "slug": "saint",
+    "name": "Saint",
+    "gender": "Female",
+    "tier": 3,
+    "elements": [
+      "White"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Area Heal",
+      "Cure",
+      "Halo",
+      "Divine Ray",
+      "Holy Word"
+    ],
+    "classChanges": [],
+    "baseAtk": 70,
+    "baseDef": 95,
+    "growth": {
+      "hp": "8-12",
+      "mp": "4-6",
+      "str": "0-2",
+      "int": "1-3",
+      "agi": "0-2"
+    },
+    "comments": "Saints are the same as Lectors, but they get a concentrated damage spell, Divine Ray."
+  },
+  {
+    "slug": "artemis",
+    "name": "Artemis",
+    "gender": "Female",
+    "tier": 3,
+    "elements": [
+      "Green"
+    ],
+    "attacks": [],
+    "spells": [
+      "Accel",
+      "Protect",
+      "Paralyze",
+      "Solid",
+      "React",
+      "Silent"
+    ],
+    "classChanges": [],
+    "baseAtk": 75,
+    "baseDef": 100,
+    "growth": {
+      "hp": "8-12",
+      "mp": "4-6",
+      "str": "0-2",
+      "int": "0-2",
+      "agi": "1-3"
+    },
+    "comments": "The Artemis is one of the most useful classes in the game."
+  },
+  {
+    "slug": "sage",
+    "name": "Sage",
+    "gender": "Female",
+    "tier": 3,
+    "elements": [
+      "White",
+      "Red",
+      "Blue"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Area Heal",
+      "Halo",
+      "Exa-Blast",
+      "Power",
+      "Frost",
+      "Geno-Frost",
+      "Flight",
+      "Fog",
+      "Charm"
+    ],
+    "classChanges": [],
+    "baseAtk": 70,
+    "baseDef": 85,
+    "growth": {
+      "hp": "8-12",
+      "mp": "8-10",
+      "str": "0-1",
+      "int": "1-3",
+      "agi": "0-2"
+    },
+    "comments": "Sages get a large variety of spells."
+  },
+  {
+    "slug": "witch",
+    "name": "Witch",
+    "gender": "Female",
+    "tier": 3,
+    "elements": [
+      "Black",
+      "Blue"
+    ],
+    "attacks": [],
+    "spells": [
+      "Venom",
+      "Dimension",
+      "Frost",
+      "Geno-Frost",
+      "Fall Berg",
+      "Fog",
+      "Charm",
+      "Meteor",
+      "Doom",
+      "Necro Rebirth"
+    ],
+    "classChanges": [],
+    "baseAtk": 60,
+    "baseDef": 85,
+    "growth": {
+      "hp": "8-12",
+      "mp": "8-10",
+      "str": "0-1",
+      "int": "1-3",
+      "agi": "0-2"
+    },
+    "comments": "Meteor Doom."
+  },
+  {
+    "slug": "prince",
+    "name": "Prince",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [],
+    "attacks": [
+      "Twin Blade",
+      "Wing Slash"
+    ],
+    "spells": [
+      "Heal",
+      "Flame"
+    ],
+    "classChanges": [],
+    "baseAtk": 75,
+    "baseDef": 100,
+    "growth": {
+      "hp": "12-16",
+      "mp": "4-6",
+      "str": "1-2",
+      "int": "1-2",
+      "agi": "1-2"
+    },
+    "comments": "Lance's class."
+  },
+  {
+    "slug": "king",
+    "name": "King",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [
+      "Red"
+    ],
+    "attacks": [],
+    "spells": [
+      "Heal",
+      "Flame",
+      "Geno-Flame"
+    ],
+    "classChanges": [],
+    "baseAtk": 80,
+    "baseDef": 100,
+    "growth": {
+      "hp": "12-16",
+      "mp": "4-6",
+      "str": "1-3",
+      "int": "1-2",
+      "agi": "1-2"
+    },
+    "comments": "By the time Lance is a King, he won't be a burden anymore (that is, if you used him at all)."
+  },
+  {
+    "slug": "lord",
+    "name": "Lord",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [
+      "Blue"
+    ],
+    "attacks": [
+      "Caladbolg",
+      "Wolf Fang"
+    ],
+    "spells": [
+      "Frost",
+      "Geno-Frost",
+      "Fog"
+    ],
+    "classChanges": [],
+    "baseAtk": 80,
+    "baseDef": 109,
+    "growth": {
+      "hp": "12-16",
+      "mp": "2-4",
+      "str": "1-3",
+      "int": "1-2",
+      "agi": "1-2"
+    },
+    "comments": "Vaynard's class."
+  },
+  {
+    "slug": "emperor",
+    "name": "Emperor",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [
+      "Red"
+    ],
+    "attacks": [
+      "Tempest Bow",
+      "Lightning Bow"
+    ],
+    "spells": [
+      "Geno-Thunder",
+      "Power"
+    ],
+    "classChanges": [],
+    "baseAtk": 80,
+    "baseDef": 110,
+    "growth": {
+      "hp": "12-16",
+      "mp": "2-4",
+      "str": "2-3",
+      "int": "0-2",
+      "agi": "1-2"
+    },
+    "comments": "Zemeckis's class."
+  },
+  {
+    "slug": "queen",
+    "name": "Queen",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [
+      "White"
+    ],
+    "attacks": [
+      "Liath-Fail"
+    ],
+    "spells": [
+      "Heal",
+      "Area Heal",
+      "Cure",
+      "Divine Ray",
+      "Holy Word",
+      "Charm",
+      "Protect"
+    ],
+    "classChanges": [],
+    "baseAtk": 115,
+    "baseDef": 90,
+    "growth": {
+      "hp": "4-8",
+      "mp": "6-8",
+      "str": "0-1",
+      "int": "1-2",
+      "agi": "1-2"
+    },
+    "comments": "Lyonesse's class."
+  },
+  {
+    "slug": "tyrant",
+    "name": "Tyrant",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [
+      "Black",
+      "Red"
+    ],
+    "attacks": [
+      "Vandal Scythe",
+      "Dark Spiral"
+    ],
+    "spells": [
+      "Curse",
+      "Weakness",
+      "Flame",
+      "Power"
+    ],
+    "classChanges": [],
+    "baseAtk": 80,
+    "baseDef": 110,
+    "growth": {
+      "hp": "8-12",
+      "mp": "4-6",
+      "str": "1-3",
+      "int": "0-2",
+      "agi": "1-3"
+    },
+    "comments": "Dryst's class."
+  },
+  {
+    "slug": "supertyrant",
+    "name": "SuperTyrant",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [],
+    "attacks": [],
+    "spells": [],
+    "classChanges": [],
+    "baseAtk": null,
+    "baseDef": null,
+    "growth": {
+      "hp": null,
+      "mp": null,
+      "str": null,
+      "int": null,
+      "agi": null
+    },
+    "comments": "For Dryst to become a SuperTyrant, all you have to do is get him to level 30."
+  },
+  {
+    "slug": "warlock",
+    "name": "Warlock",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [
+      "Red",
+      "Blue",
+      "Green"
+    ],
+    "attacks": [
+      "Word of Magic"
+    ],
+    "spells": [
+      "Heal",
+      "Flame",
+      "Geno-Flame",
+      "Thunder",
+      "Geno-Thunder",
+      "Exa-Blast",
+      "Frost",
+      "Geno-Frost",
+      "Flight",
+      "Silent"
+    ],
+    "classChanges": [],
+    "baseAtk": 60,
+    "baseDef": 90,
+    "growth": {
+      "hp": "4-8",
+      "mp": "6-8",
+      "str": "0-2",
+      "int": "2-3",
+      "agi": "1-2"
+    },
+    "comments": "Cai's class."
+  },
+  {
+    "slug": "death-knight",
+    "name": "Death Knight",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [
+      "Black",
+      "Red"
+    ],
+    "attacks": [
+      "Death Bringer",
+      "Dolorious Stroke"
+    ],
+    "spells": [
+      "Curse",
+      "Geno-Flame"
+    ],
+    "classChanges": [],
+    "baseAtk": 85,
+    "baseDef": 110,
+    "growth": {
+      "hp": "12-16",
+      "mp": "6-8",
+      "str": "2-3",
+      "int": "1-2",
+      "agi": "1-3"
+    },
+    "comments": "Cador's class."
+  },
+  {
+    "slug": "ninja",
+    "name": "Ninja",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [
+      "Black",
+      "Green"
+    ],
+    "attacks": [
+      "Kunai",
+      "Illusion",
+      "Shuriken"
+    ],
+    "spells": [
+      "Weakness",
+      "Accel",
+      "Paralyze"
+    ],
+    "classChanges": [],
+    "baseAtk": 70,
+    "baseDef": 95,
+    "growth": {
+      "hp": "8-12",
+      "mp": "0-2",
+      "str": "1-2",
+      "int": "0-1",
+      "agi": "1-3"
+    },
+    "comments": "Shiraha and Kazan's class."
+  },
+  {
+    "slug": "ninja-master",
+    "name": "Ninja Master",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [
+      "Black",
+      "Green"
+    ],
+    "attacks": [],
+    "spells": [
+      "Dimension",
+      "Weakness",
+      "Accel",
+      "Protect",
+      "Paralyze",
+      "Solid",
+      "Silent"
+    ],
+    "classChanges": [],
+    "baseAtk": 80,
+    "baseDef": 100,
+    "growth": {
+      "hp": "8-12",
+      "mp": "2-4",
+      "str": "1-2",
+      "int": "0-2",
+      "agi": "1-3"
+    },
+    "comments": "Take everything useful about a ninja, add Protect, Solid, Silent, Dimension, and higher stat growth, and you get a Ninja Master."
+  },
+  {
+    "slug": "claimer",
+    "name": "Claimer",
+    "gender": "Female",
+    "tier": 4,
+    "elements": [],
+    "attacks": [
+      "Endless Seeker"
+    ],
+    "spells": [
+      "Venom",
+      "Meteor Doom",
+      "Curse",
+      "Dimension",
+      "Weakness",
+      "Necro Rebirth",
+      "Geno-Thunder",
+      "Exa-Blast",
+      "Fall Berg",
+      "Solid"
+    ],
+    "classChanges": [],
+    "baseAtk": 70,
+    "baseDef": 95,
+    "growth": {
+      "hp": "12-16",
+      "mp": "6-8",
+      "str": "1-2",
+      "int": "2-3",
+      "agi": "1-3"
+    },
+    "comments": "Bulnoil's class."
+  }
+]

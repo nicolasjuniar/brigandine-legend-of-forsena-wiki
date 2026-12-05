@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "heal",
+    "name": "Heal",
+    "element": "White",
+    "mp": 65,
+    "power": 180,
+    "range": "3 Hex Range",
+    "description": "Restores a large amount of HP to one ally.",
+    "notes": ""
+  },
+  {
+    "slug": "cure",
+    "name": "Cure",
+    "element": "White",
+    "mp": 54,
+    "power": null,
+    "range": "4 Hex Range",
+    "description": "Removes status disorders from one ally.",
+    "notes": ""
+  },
+  {
+    "slug": "divine-ray",
+    "name": "Divine Ray",
+    "element": "White",
+    "mp": 112,
+    "power": 180,
+    "range": "2 Hex Range",
+    "description": "Powerful single-target white magic attack.",
+    "notes": ""
+  },
+  {
+    "slug": "area-heal",
+    "name": "Area Heal",
+    "element": "White",
+    "mp": 147,
+    "power": 120,
+    "range": "2 Hex Radius",
+    "description": "Heals all allies within two hexes of the caster.",
+    "notes": ""
+  },
+  {
+    "slug": "halo",
+    "name": "Halo",
+    "element": "White",
+    "mp": 88,
+    "power": null,
+    "range": "4 Hex Range",
+    "description": "Guarantees the target’s physical attacks hit and boosts experience gained.",
+    "notes": ""
+  },
+  {
+    "slug": "holy-word",
+    "name": "Holy Word",
+    "element": "White",
+    "mp": 183,
+    "power": 70,
+    "range": "4 Hex Radius",
+    "description": "Damages every unit within a four-hex radius of the caster; can hit allies.",
+    "notes": ""
+  },
+  {
+    "slug": "weakness",
+    "name": "Weakness",
+    "element": "Black",
+    "mp": 66,
+    "power": null,
+    "range": "4 Hex Range",
+    "description": "Halves an enemy’s ATK and DEF.",
+    "notes": ""
+  },
+  {
+    "slug": "dimension",
+    "name": "Dimension",
+    "element": "Black",
+    "mp": 93,
+    "power": null,
+    "range": "",
+    "description": "Teleports an enemy away from the battlefield.",
+    "notes": ""
+  },
+  {
+    "slug": "venom",
+    "name": "Venom",
+    "element": "Black",
+    "mp": 45,
+    "power": 70,
+    "range": "3 Hex Range",
+    "description": "Black magic attack that can inflict poison.",
+    "notes": ""
+  },
+  {
+    "slug": "curse",
+    "name": "Curse",
+    "element": "Black",
+    "mp": 108,
+    "power": 170,
+    "range": "2 Hex Range",
+    "description": "Strong single-target black magic attack.",
+    "notes": ""
+  },
+  {
+    "slug": "necro-rebirth",
+    "name": "Necro Rebirth",
+    "element": "Black",
+    "mp": 97,
+    "power": null,
+    "range": "1 Hex Range",
+    "description": "Revives a fallen unit until the battle ends.",
+    "notes": ""
+  },
+  {
+    "slug": "meteor-doom",
+    "name": "Meteor Doom",
+    "element": "Black",
+    "mp": 255,
+    "power": 140,
+    "range": "3 Hex Radius",
+    "description": "Devastating area attack with friendly fire over a three-hex radius.",
+    "notes": ""
+  },
+  {
+    "slug": "flame",
+    "name": "Flame",
+    "element": "Red",
+    "mp": 68,
+    "power": 120,
+    "range": "3 Hex Range",
+    "description": "Standard single-target red magic attack.",
+    "notes": ""
+  },
+  {
+    "slug": "geno-flame",
+    "name": "Geno-Flame",
+    "element": "Red",
+    "mp": 166,
+    "power": 90,
+    "range": "3 Hex Radius",
+    "description": "Damages all enemies within three hexes of the caster.",
+    "notes": ""
+  },
+  {
+    "slug": "power",
+    "name": "Power",
+    "element": "Red",
+    "mp": 62,
+    "power": null,
+    "range": "4 Hex Range",
+    "description": "Multiplies an ally’s ATK by 1.5.",
+    "notes": ""
+  },
+  {
+    "slug": "thunder",
+    "name": "Thunder",
+    "element": "Red",
+    "mp": 91,
+    "power": 150,
+    "range": "",
+    "description": "Strong single-target red magic attack.",
+    "notes": ""
+  },
+  {
+    "slug": "exa-blast",
+    "name": "Exa-Blast",
+    "element": "Red",
+    "mp": 152,
+    "power": 200,
+    "range": "2 Hex Range",
+    "description": "Very powerful single-target red magic attack.",
+    "notes": ""
+  },
+  {
+    "slug": "geno-thunder",
+    "name": "Geno-Thunder",
+    "element": "Red",
+    "mp": 193,
+    "power": 120,
+    "range": "3 Hex Radius",
+    "description": "Area red magic attack around the target hex.",
+    "notes": ""
+  },
+  {
+    "slug": "fog",
+    "name": "Fog",
+    "element": "Blue",
+    "mp": 49,
+    "power": null,
+    "range": "4 Hex Range",
+    "description": "Lowers an enemy’s hit rate.",
+    "notes": ""
+  },
+  {
+    "slug": "frost",
+    "name": "Frost",
+    "element": "Blue",
+    "mp": 68,
+    "power": 120,
+    "range": "3 Hex Range",
+    "description": "Standard single-target blue magic attack.",
+    "notes": ""
+  },
+  {
+    "slug": "geno-frost",
+    "name": "Geno-Frost",
+    "element": "Blue",
+    "mp": 166,
+    "power": 90,
+    "range": "3 Hex Radius",
+    "description": "Damages all enemies within three hexes of the caster.",
+    "notes": ""
+  },
+  {
+    "slug": "charm",
+    "name": "Charm",
+    "element": "Blue",
+    "mp": 110,
+    "power": null,
+    "range": "2 Hex Range",
+    "description": "Makes an enemy fight its own allies.",
+    "notes": ""
+  },
+  {
+    "slug": "flight",
+    "name": "Flight",
+    "element": "Blue",
+    "mp": 90,
+    "power": null,
+    "range": "3 Hex Range",
+    "description": "Grants a unit flight, extending movement and evasion.",
+    "notes": ""
+  },
+  {
+    "slug": "fall-berg",
+    "name": "Fall Berg",
+    "element": "Blue",
+    "mp": 135,
+    "power": 190,
+    "range": "2 Hex Range",
+    "description": "Very powerful single-target blue magic attack.",
+    "notes": ""
+  },
+  {
+    "slug": "silent",
+    "name": "Silent",
+    "element": "Green",
+    "mp": 50,
+    "power": null,
+    "range": "4 Hex Range",
+    "description": "Prevents a target from casting magic.",
+    "notes": ""
+  },
+  {
+    "slug": "protect",
+    "name": "Protect",
+    "element": "Green",
+    "mp": 61,
+    "power": null,
+    "range": "4 Hex Range",
+    "description": "Adds 30 DEF to a target.",
+    "notes": ""
+  },
+  {
+    "slug": "solid",
+    "name": "Solid",
+    "element": "Green",
+    "mp": 77,
+    "power": null,
+    "range": "",
+    "description": "Petrifies an enemy, giving 150 DEF but preventing counterattacks.",
+    "notes": ""
+  },
+  {
+    "slug": "accel",
+    "name": "Accel",
+    "element": "Green",
+    "mp": 59,
+    "power": null,
+    "range": "3 Hex Range",
+    "description": "Increases a unit’s movement.",
+    "notes": ""
+  },
+  {
+    "slug": "paralyze",
+    "name": "Paralyze",
+    "element": "Green",
+    "mp": 77,
+    "power": null,
+    "range": "3 Hex Range",
+    "description": "Paralyzes an enemy so it cannot counterattack.",
+    "notes": ""
+  },
+  {
+    "slug": "react",
+    "name": "React",
+    "element": "Green",
+    "mp": 126,
+    "power": null,
+    "range": "2 Hex Range",
+    "description": "Allows another unit to act twice in one turn.",
+    "notes": ""
+  }
+]

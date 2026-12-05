@@ -1,0 +1,1113 @@
+[
+  {
+    "slug": "laevatein",
+    "name": "Laevatein",
+    "category": "Weapon",
+    "effect": "ATK +20, Hit-5",
+    "notes": "Element: Red",
+    "classes": [
+      "Cavalier",
+      "Paladin",
+      "Avenger"
+    ]
+  },
+  {
+    "slug": "answeller",
+    "name": "Answeller",
+    "category": "Weapon",
+    "effect": "ATK +14",
+    "notes": "Element: White",
+    "classes": [
+      "Cavalier",
+      "Paladin",
+      "Avenger"
+    ]
+  },
+  {
+    "slug": "mithril-sword",
+    "name": "Mithril Sword",
+    "category": "Weapon",
+    "effect": "MP+20, ATK +10, INT+4",
+    "notes": "",
+    "classes": [
+      "Cavalier",
+      "Paladin",
+      "Avenger"
+    ]
+  },
+  {
+    "slug": "flame-edge",
+    "name": "Flame Edge",
+    "category": "Weapon",
+    "effect": "ATK +8",
+    "notes": "Element: Red",
+    "classes": [
+      "Cavalier",
+      "Paladin",
+      "Avenger"
+    ]
+  },
+  {
+    "slug": "claimh-solais",
+    "name": "Claimh Solais",
+    "category": "Weapon",
+    "effect": "MP+30",
+    "notes": "Element: White",
+    "classes": [
+      "Cavalier",
+      "Paladin",
+      "Avenger"
+    ]
+  },
+  {
+    "slug": "bastard-sword",
+    "name": "Bastard Sword",
+    "category": "Weapon",
+    "effect": "ATK +6",
+    "notes": "",
+    "classes": [
+      "Cavalier",
+      "Paladin",
+      "Avenger"
+    ]
+  },
+  {
+    "slug": "gram",
+    "name": "Gram",
+    "category": "Weapon",
+    "effect": "ATK +18",
+    "notes": "",
+    "classes": [
+      "Cavalier",
+      "Paladin",
+      "Avenger"
+    ]
+  },
+  {
+    "slug": "tyrhung",
+    "name": "Tyrhung",
+    "category": "Weapon",
+    "effect": "ATK +14, Hit+5",
+    "notes": "Element: Black",
+    "classes": [
+      "Cavalier",
+      "Paladin",
+      "Avenger"
+    ]
+  },
+  {
+    "slug": "ice-sword",
+    "name": "Ice Sword",
+    "category": "Weapon",
+    "effect": "ATK +8",
+    "notes": "Element: Blue",
+    "classes": [
+      "Cavalier",
+      "Paladin",
+      "Avenger"
+    ]
+  },
+  {
+    "slug": "death-master",
+    "name": "Death Master",
+    "category": "Weapon",
+    "effect": "ATK +22, Hit-10",
+    "notes": "",
+    "classes": [
+      "Fighter class"
+    ]
+  },
+  {
+    "slug": "evil-buster",
+    "name": "Evil Buster",
+    "category": "Weapon",
+    "effect": "ATK +12, Hit+5",
+    "notes": "Element: White",
+    "classes": [
+      "Fighter class"
+    ]
+  },
+  {
+    "slug": "claymore",
+    "name": "Claymore",
+    "category": "Weapon",
+    "effect": "ATK +10",
+    "notes": "",
+    "classes": [
+      "Fighter class"
+    ]
+  },
+  {
+    "slug": "giant-sword",
+    "name": "Giant Sword",
+    "category": "Weapon",
+    "effect": "ATK-6, Hit-5, DEF+6, Rune Power + 15",
+    "notes": "",
+    "classes": [
+      "Fighter class"
+    ]
+  },
+  {
+    "slug": "kokoro",
+    "name": "Kokoro",
+    "category": "Weapon",
+    "effect": "ATK +16, Hit+10, Rune Power-30",
+    "notes": "",
+    "classes": [
+      "Samurai",
+      "Shogun"
+    ]
+  },
+  {
+    "slug": "kaze",
+    "name": "Kaze",
+    "category": "Weapon",
+    "effect": "ATK +10",
+    "notes": "Element: Black",
+    "classes": [
+      "Samurai",
+      "Shogun"
+    ]
+  },
+  {
+    "slug": "tora",
+    "name": "Tora",
+    "category": "Weapon",
+    "effect": "ATK +8",
+    "notes": "",
+    "classes": [
+      "Samurai",
+      "Shogun"
+    ]
+  },
+  {
+    "slug": "tsuki",
+    "name": "Tsuki",
+    "category": "Weapon",
+    "effect": "ATK +19, HP+5",
+    "notes": "Element: Blue",
+    "classes": [
+      "Samurai",
+      "Shogun"
+    ]
+  },
+  {
+    "slug": "kusanagi",
+    "name": "Kusanagi",
+    "category": "Weapon",
+    "effect": "ATK +5, Rune Power +20",
+    "notes": "",
+    "classes": [
+      "Samurai",
+      "Shogun"
+    ]
+  },
+  {
+    "slug": "balor",
+    "name": "Balor",
+    "category": "Weapon",
+    "effect": "ATK +18",
+    "notes": "Element: Black",
+    "classes": [
+      "Barbarian and Berserker"
+    ]
+  },
+  {
+    "slug": "revolving-axe",
+    "name": "Revolving Axe",
+    "category": "Weapon",
+    "effect": "ATK +14, Hit+8",
+    "notes": "",
+    "classes": [
+      "Barbarian and Berserker"
+    ]
+  },
+  {
+    "slug": "flame-axe",
+    "name": "Flame Axe",
+    "category": "Weapon",
+    "effect": "ATK +10",
+    "notes": "Element: Red",
+    "classes": [
+      "Barbarian and Berserker"
+    ]
+  },
+  {
+    "slug": "beheading-axe",
+    "name": "Beheading Axe",
+    "category": "Weapon",
+    "effect": "ATK +8",
+    "notes": "Element: Black",
+    "classes": [
+      "Barbarian and Berserker"
+    ]
+  },
+  {
+    "slug": "dwarf-axe",
+    "name": "Dwarf Axe",
+    "category": "Weapon",
+    "effect": "ATK +6, Hit+5",
+    "notes": "",
+    "classes": [
+      "Barbarian and Berserker"
+    ]
+  },
+  {
+    "slug": "gae-bolg",
+    "name": "Gae Bolg",
+    "category": "Weapon",
+    "effect": "ATK +18, Hit+10",
+    "notes": "",
+    "classes": [
+      "Lancer",
+      "Valkyrie"
+    ]
+  },
+  {
+    "slug": "goddess-spear",
+    "name": "Goddess Spear",
+    "category": "Weapon",
+    "effect": "ATK +8",
+    "notes": "Element: White",
+    "classes": [
+      "Lancer",
+      "Valkyrie"
+    ]
+  },
+  {
+    "slug": "black-spear",
+    "name": "Black Spear",
+    "category": "Weapon",
+    "effect": "ATK +6",
+    "notes": "Element: Black",
+    "classes": [
+      "Lancer",
+      "Valkyrie"
+    ]
+  },
+  {
+    "slug": "ice-javelin",
+    "name": "Ice Javelin",
+    "category": "Weapon",
+    "effect": "ATK +10",
+    "notes": "Element: Blue",
+    "classes": [
+      "Lancer",
+      "Valkyrie"
+    ]
+  },
+  {
+    "slug": "gungnir",
+    "name": "Gungnir",
+    "category": "Weapon",
+    "effect": "ATK +24, Hit+5",
+    "notes": "",
+    "classes": [
+      "Lancer",
+      "Valkyrie"
+    ]
+  },
+  {
+    "slug": "brionac",
+    "name": "Brionac",
+    "category": "Weapon",
+    "effect": "ATK +16",
+    "notes": "",
+    "classes": [
+      "Lancer",
+      "Valkyrie"
+    ]
+  },
+  {
+    "slug": "mithril-spear",
+    "name": "Mithril Spear",
+    "category": "Weapon",
+    "effect": "MP+20, ATK +12, INT+2",
+    "notes": "",
+    "classes": [
+      "Lancer",
+      "Valkyrie"
+    ]
+  },
+  {
+    "slug": "crescent-bow",
+    "name": "Crescent Bow",
+    "category": "Weapon",
+    "effect": "ATK +19, INT+2,Hit+8",
+    "notes": "",
+    "classes": [
+      "Scout",
+      "Archer",
+      "Artemis"
+    ]
+  },
+  {
+    "slug": "heaven-bow",
+    "name": "Heaven Bow",
+    "category": "Weapon",
+    "effect": "ATK +15",
+    "notes": "Element: White",
+    "classes": [
+      "Scout",
+      "Archer",
+      "Artemis"
+    ]
+  },
+  {
+    "slug": "mithril-bow",
+    "name": "Mithril Bow",
+    "category": "Weapon",
+    "effect": "MP+20, ATK +10, INT+4",
+    "notes": "",
+    "classes": [
+      "Scout",
+      "Archer",
+      "Artemis"
+    ]
+  },
+  {
+    "slug": "flame-bow",
+    "name": "Flame Bow",
+    "category": "Weapon",
+    "effect": "ATK +8",
+    "notes": "Element: Red",
+    "classes": [
+      "Scout",
+      "Archer",
+      "Artemis"
+    ]
+  },
+  {
+    "slug": "elven-bow",
+    "name": "Elven Bow",
+    "category": "Weapon",
+    "effect": "ATK +6, Hit+5",
+    "notes": "",
+    "classes": [
+      "Scout",
+      "Archer",
+      "Artemis"
+    ]
+  },
+  {
+    "slug": "striking-staff",
+    "name": "Striking Staff",
+    "category": "Weapon",
+    "effect": "ATK +10",
+    "notes": "",
+    "classes": [
+      "Mage",
+      "Sorcerer",
+      "Druid",
+      "Wizard",
+      "Necromancer"
+    ]
+  },
+  {
+    "slug": "red-staff",
+    "name": "Red Staff",
+    "category": "Weapon",
+    "effect": "INT+4",
+    "notes": "Element: Red",
+    "classes": [
+      "Mage",
+      "Sorcerer",
+      "Druid",
+      "Wizard",
+      "Necromancer"
+    ]
+  },
+  {
+    "slug": "blue-staff",
+    "name": "Blue Staff",
+    "category": "Weapon",
+    "effect": "INT+4",
+    "notes": "Element: Blue",
+    "classes": [
+      "Mage",
+      "Sorcerer",
+      "Druid",
+      "Wizard",
+      "Necromancer"
+    ]
+  },
+  {
+    "slug": "ganbantein",
+    "name": "Ganbantein",
+    "category": "Weapon",
+    "effect": "ATK +8, INT+8",
+    "notes": "",
+    "classes": [
+      "Mage",
+      "Sorcerer",
+      "Druid",
+      "Wizard",
+      "Necromancer"
+    ]
+  },
+  {
+    "slug": "mithril-staff",
+    "name": "Mithril Staff",
+    "category": "Weapon",
+    "effect": "MP+20, ATK +12, INT+2",
+    "notes": "",
+    "classes": [
+      "Mage",
+      "Sorcerer",
+      "Druid",
+      "Wizard",
+      "Necromancer"
+    ]
+  },
+  {
+    "slug": "telesis",
+    "name": "Telesis",
+    "category": "Weapon",
+    "effect": "ATK +18, Hit+5",
+    "notes": "",
+    "classes": [
+      "Cleric",
+      "Lector",
+      "Saint"
+    ]
+  },
+  {
+    "slug": "mithril-rod",
+    "name": "Mithril Rod",
+    "category": "Weapon",
+    "effect": "MP+20, ATK +6, INT+4",
+    "notes": "",
+    "classes": [
+      "Cleric",
+      "Lector",
+      "Saint"
+    ]
+  },
+  {
+    "slug": "madonnas-rod",
+    "name": "Madonna's Rod",
+    "category": "Weapon",
+    "effect": "INT+4",
+    "notes": "Element: White",
+    "classes": [
+      "Cleric",
+      "Lector",
+      "Saint"
+    ]
+  },
+  {
+    "slug": "death-rod",
+    "name": "Death Rod",
+    "category": "Weapon",
+    "effect": "ATK +12, INT+2",
+    "notes": "Element: Black",
+    "classes": [
+      "Cleric",
+      "Lector",
+      "Saint"
+    ]
+  },
+  {
+    "slug": "gravity-mace",
+    "name": "Gravity Mace",
+    "category": "Weapon",
+    "effect": "ATK +12",
+    "notes": "",
+    "classes": [
+      "Priest",
+      "Bishop",
+      "Cardinal"
+    ]
+  },
+  {
+    "slug": "judgement-mace",
+    "name": "Judgement Mace",
+    "category": "Weapon",
+    "effect": "ATK +6",
+    "notes": "Element: White",
+    "classes": [
+      "Priest",
+      "Bishop",
+      "Cardinal"
+    ]
+  },
+  {
+    "slug": "brave-hammer",
+    "name": "Brave Hammer",
+    "category": "Weapon",
+    "effect": "HP+10, ATK +10",
+    "notes": "",
+    "classes": [
+      "Priest",
+      "Bishop",
+      "Cardinal"
+    ]
+  },
+  {
+    "slug": "skull-flail",
+    "name": "Skull Flail",
+    "category": "Weapon",
+    "effect": "ATK +18",
+    "notes": "Element: Black",
+    "classes": [
+      "Priest",
+      "Bishop",
+      "Cardinal"
+    ]
+  },
+  {
+    "slug": "mithril-mace",
+    "name": "Mithril Mace",
+    "category": "Weapon",
+    "effect": "MP+20, ATK +8, INT+4",
+    "notes": "",
+    "classes": [
+      "Priest",
+      "Bishop",
+      "Cardinal"
+    ]
+  },
+  {
+    "slug": "cat-o-nine-tail",
+    "name": "Cat O' Nine Tail",
+    "category": "Weapon",
+    "effect": "ATK +12",
+    "notes": "",
+    "classes": [
+      "Enchantress",
+      "Sorceress",
+      "Witch"
+    ]
+  },
+  {
+    "slug": "snake-tongue",
+    "name": "Snake Tongue",
+    "category": "Weapon",
+    "effect": "ATK +8, Hit+10",
+    "notes": "Element: Red",
+    "classes": [
+      "Enchantress",
+      "Sorceress",
+      "Witch"
+    ]
+  },
+  {
+    "slug": "torn-whip",
+    "name": "Torn Whip",
+    "category": "Weapon",
+    "effect": "ATK +6",
+    "notes": "",
+    "classes": [
+      "Enchantress",
+      "Sorceress",
+      "Witch"
+    ]
+  },
+  {
+    "slug": "love-whip",
+    "name": "Love Whip",
+    "category": "Weapon",
+    "effect": "ATK-10, Hit-10, Rune Power +10",
+    "notes": "",
+    "classes": [
+      "Enchantress",
+      "Sorceress",
+      "Witch"
+    ]
+  },
+  {
+    "slug": "blast-knuckle",
+    "name": "Blast Knuckle",
+    "category": "Weapon",
+    "effect": "ATK +18",
+    "notes": "Element: Red",
+    "classes": [
+      "Ranger",
+      "Monk",
+      "Grappler",
+      "Guardian",
+      "Champion"
+    ]
+  },
+  {
+    "slug": "speed-knuckle",
+    "name": "Speed Knuckle",
+    "category": "Weapon",
+    "effect": "ATK +9, Hit+10",
+    "notes": "",
+    "classes": [
+      "Ranger",
+      "Monk",
+      "Grappler",
+      "Guardian",
+      "Champion"
+    ]
+  },
+  {
+    "slug": "rivet-knuckle",
+    "name": "Rivet Knuckle",
+    "category": "Weapon",
+    "effect": "ATK +6",
+    "notes": "",
+    "classes": [
+      "Ranger",
+      "Monk",
+      "Grappler",
+      "Guardian",
+      "Champion"
+    ]
+  },
+  {
+    "slug": "ogre-knuckle",
+    "name": "Ogre Knuckle",
+    "category": "Weapon",
+    "effect": "ATK +13",
+    "notes": "Element: Black",
+    "classes": [
+      "Ranger",
+      "Monk",
+      "Grappler",
+      "Guardian",
+      "Champion"
+    ]
+  },
+  {
+    "slug": "wind-knuckle",
+    "name": "Wind Knuckle",
+    "category": "Weapon",
+    "effect": "ATK +16",
+    "notes": "Element: Blue",
+    "classes": [
+      "Ranger",
+      "Monk",
+      "Grappler",
+      "Guardian",
+      "Champion"
+    ]
+  },
+  {
+    "slug": "shock-knife",
+    "name": "Shock Knife",
+    "category": "Weapon",
+    "effect": "ATK +14, Hit+10",
+    "notes": "Element: Red",
+    "classes": [
+      "Ninja",
+      "Ninja Master"
+    ]
+  },
+  {
+    "slug": "painless-knife",
+    "name": "Painless Knife",
+    "category": "Weapon",
+    "effect": "ATK +8",
+    "notes": "",
+    "classes": [
+      "Ninja",
+      "Ninja Master"
+    ]
+  },
+  {
+    "slug": "the-ripper",
+    "name": "The Ripper",
+    "category": "Weapon",
+    "effect": "MP-20, ATK +9, INT-10, _____, / 6.2 \\_________________________________________________________________, ========================================================================, Armor List, ========================================================================, Certain classes can only equip certain armor. Here is the list of, armor (i.e. accessories, shields, plate mails, robes, helmets, hats, gloves and boots). BTW, below is a summary.",
+    "notes": "Element: Black",
+    "classes": [
+      "Ninja",
+      "Ninja Master"
+    ]
+  },
+  {
+    "slug": "pin-of-defense",
+    "name": "Pin of Defense*",
+    "category": "Accessory",
+    "effect": "DEF+8, Lowers damage by magic",
+    "notes": ""
+  },
+  {
+    "slug": "talisman",
+    "name": "Talisman",
+    "category": "Accessory",
+    "effect": "Prevent status disorder",
+    "notes": ""
+  },
+  {
+    "slug": "wiseman-medal",
+    "name": "Wiseman Medal",
+    "category": "Accessory",
+    "effect": "MP+10, INT+2",
+    "notes": ""
+  },
+  {
+    "slug": "ancient-book",
+    "name": "Ancient Book",
+    "category": "Accessory",
+    "effect": "INT+6",
+    "notes": ""
+  },
+  {
+    "slug": "fire-amulet",
+    "name": "Fire Amulet",
+    "category": "Accessory",
+    "effect": "Red resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "sacred-amulet",
+    "name": "Sacred Amulet",
+    "category": "Accessory",
+    "effect": "White resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "ring-of-sorcery",
+    "name": "Ring of Sorcery",
+    "category": "Accessory",
+    "effect": "MP+30, INT+4",
+    "notes": ""
+  },
+  {
+    "slug": "earring-of-the-sea",
+    "name": "Earring of the Sea",
+    "category": "Accessory",
+    "effect": "DEF+2, Blue resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "antimagic-ring",
+    "name": "AntiMagic Ring",
+    "category": "Accessory",
+    "effect": "Lowers damage caused by magic",
+    "notes": ""
+  },
+  {
+    "slug": "wind-armband",
+    "name": "Wind Armband",
+    "category": "Accessory",
+    "effect": "AGI+5",
+    "notes": ""
+  },
+  {
+    "slug": "forest-amulet",
+    "name": "Forest Amulet",
+    "category": "Accessory",
+    "effect": "Green resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "solomons-ring",
+    "name": "Solomon's Ring",
+    "category": "Accessory",
+    "effect": "Rune Power+30, Rune Area +1",
+    "notes": ""
+  },
+  {
+    "slug": "heal-ring",
+    "name": "Heal Ring",
+    "category": "Accessory",
+    "effect": "Gain 20 HP every turn",
+    "notes": ""
+  },
+  {
+    "slug": "almighty-ring",
+    "name": "Almighty Ring",
+    "category": "Accessory",
+    "effect": "STR+3, INT+3, AGI+3, DEF+3",
+    "notes": ""
+  },
+  {
+    "slug": "soldiers-medal",
+    "name": "Soldier's Medal",
+    "category": "Accessory",
+    "effect": "HP+20, STR+2",
+    "notes": ""
+  },
+  {
+    "slug": "rune-armband",
+    "name": "Rune Armband",
+    "category": "Accessory",
+    "effect": "Rune Power +25",
+    "notes": ""
+  },
+  {
+    "slug": "black-amulet",
+    "name": "Black Amulet",
+    "category": "Accessory",
+    "effect": "Black resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "bell-of-comfort",
+    "name": "Bell of Comfort",
+    "category": "Accessory",
+    "effect": "Rune Power +15",
+    "notes": ""
+  },
+  {
+    "slug": "pirates-medal",
+    "name": "Pirate's Medal",
+    "category": "Accessory",
+    "effect": "AGI+2",
+    "notes": ""
+  },
+  {
+    "slug": "ice-amulet",
+    "name": "Ice Amulet",
+    "category": "Accessory",
+    "effect": "Blue resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "apostles-horn",
+    "name": "Apostle's Horn",
+    "category": "Accessory",
+    "effect": "Rune Area+1",
+    "notes": ""
+  },
+  {
+    "slug": "rierres-ring",
+    "name": "Rierre's Ring*",
+    "category": "Accessory",
+    "effect": "INT+5, DEF+5, Red Resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "battle-shield",
+    "name": "Battle Shield",
+    "category": "Shield",
+    "effect": "ATK +4, DEF+8",
+    "notes": ""
+  },
+  {
+    "slug": "flame-shield",
+    "name": "Flame Shield",
+    "category": "Shield",
+    "effect": "DEF+7, Red Resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "ice-shield",
+    "name": "Ice Shield",
+    "category": "Shield",
+    "effect": "DEF+7, Blue Resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "large-shield",
+    "name": "Large Shield",
+    "category": "Shield",
+    "effect": "DEF+5",
+    "notes": ""
+  },
+  {
+    "slug": "aegis",
+    "name": "Aegis",
+    "category": "Shield",
+    "effect": "ATK +8",
+    "notes": ""
+  },
+  {
+    "slug": "diamond-mail",
+    "name": "Diamond Mail",
+    "category": "Plate Mail",
+    "effect": "Evade-30, DEF+22, MOV:Down, Red resist Down.",
+    "notes": ""
+  },
+  {
+    "slug": "ice-mail",
+    "name": "Ice Mail",
+    "category": "Plate Mail",
+    "effect": "DEF+10",
+    "notes": "Element: Blue"
+  },
+  {
+    "slug": "volcano-armor",
+    "name": "Volcano Armor",
+    "category": "Plate Mail",
+    "effect": "DEF+15",
+    "notes": "Element: Red"
+  },
+  {
+    "slug": "holy-armor",
+    "name": "Holy Armor",
+    "category": "Plate Mail",
+    "effect": "DEF+12",
+    "notes": "Element: White"
+  },
+  {
+    "slug": "evil-armor",
+    "name": "Evil Armor",
+    "category": "Plate Mail",
+    "effect": "DEF+12",
+    "notes": "Element: Black"
+  },
+  {
+    "slug": "heavy-armor",
+    "name": "Heavy Armor",
+    "category": "Plate Mail",
+    "effect": "DEF+6",
+    "notes": ""
+  },
+  {
+    "slug": "light-robe",
+    "name": "Light Robe",
+    "category": "Robe",
+    "effect": "DEF+8, White resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "dark-robe",
+    "name": "Dark Robe",
+    "category": "Robe",
+    "effect": "DEF+8, Black resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "mirage-robe",
+    "name": "Mirage Robe",
+    "category": "Robe",
+    "effect": "Evade+10, DEF+4",
+    "notes": ""
+  },
+  {
+    "slug": "solar-robe",
+    "name": "Solar Robe",
+    "category": "Robe",
+    "effect": "DEF+6, Red resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "icyfog-robe",
+    "name": "IcyFog Robe",
+    "category": "Robe",
+    "effect": "DEF+6, Blue resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "star-robe",
+    "name": "Star Robe",
+    "category": "Robe",
+    "effect": "Evade+5, DEF+5",
+    "notes": ""
+  },
+  {
+    "slug": "rune-helm",
+    "name": "Rune Helm",
+    "category": "Helmet",
+    "effect": "DEF+4, Rune Area+1",
+    "notes": ""
+  },
+  {
+    "slug": "horned-helm",
+    "name": "Horned Helm",
+    "category": "Helmet",
+    "effect": "DEF+5",
+    "notes": ""
+  },
+  {
+    "slug": "brute-mask",
+    "name": "Brute Mask",
+    "category": "Helmet",
+    "effect": "HP+30, ATK +4, INT-8",
+    "notes": ""
+  },
+  {
+    "slug": "aiguil-helm",
+    "name": "Aiguil Helm",
+    "category": "Helmet",
+    "effect": "HP+10, DEF+10",
+    "notes": ""
+  },
+  {
+    "slug": "circlet-of-wits",
+    "name": "Circlet of Wits",
+    "category": "Hat",
+    "effect": "INT+6",
+    "notes": ""
+  },
+  {
+    "slug": "cool-hat",
+    "name": "Cool Hat",
+    "category": "Hat",
+    "effect": "DEF+3, Blue resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "fairy-crown",
+    "name": "Fairy Crown",
+    "category": "Hat",
+    "effect": "INT+4, DEF+1",
+    "notes": ""
+  },
+  {
+    "slug": "pixie-hat",
+    "name": "Pixie Hat",
+    "category": "Hat",
+    "effect": "INT+2, DEF+2",
+    "notes": ""
+  },
+  {
+    "slug": "precise-glove",
+    "name": "Precise Glove",
+    "category": "Glove",
+    "effect": "Hit+15, DEF+6",
+    "notes": ""
+  },
+  {
+    "slug": "power-glove",
+    "name": "Power Glove",
+    "category": "Glove",
+    "effect": "ATK +8, DEF+4",
+    "notes": ""
+  },
+  {
+    "slug": "ruby-glove",
+    "name": "Ruby Glove",
+    "category": "Glove",
+    "effect": "MP+20, DEF+8, Red resist Up",
+    "notes": ""
+  },
+  {
+    "slug": "fairy-pumps",
+    "name": "Fairy Pumps",
+    "category": "Boot",
+    "effect": "Evade+5, MOV: Up",
+    "notes": ""
+  },
+  {
+    "slug": "wing-shoes",
+    "name": "Wing Shoes",
+    "category": "Boot",
+    "effect": "DEF+2, MOV:Down, Type: High Sky",
+    "notes": ""
+  },
+  {
+    "slug": "aqua-shoes",
+    "name": "Aqua Shoes",
+    "category": "Boot",
+    "effect": "MOV Type: Shoal",
+    "notes": ""
+  },
+  {
+    "slug": "flipper-boots",
+    "name": "Flipper Boots",
+    "category": "Boot",
+    "effect": "DEF+3, Type: Water",
+    "notes": ""
+  },
+  {
+    "slug": "valients-wing",
+    "name": "Valient's WIng",
+    "category": "Boot",
+    "effect": "Type: High Sky",
+    "notes": ""
+  },
+  {
+    "slug": "speed-boots",
+    "name": "Speed Boots",
+    "category": "Boot",
+    "effect": "MOV: Up",
+    "notes": ""
+  }
+]

@@ -1,0 +1,709 @@
+[
+  {
+    "slug": "new-almekia",
+    "name": "New Almekia",
+    "ruler": "Lance",
+    "color": "Red",
+    "difficulty": "Easy",
+    "background": "Lance retreats from the coup in Logres to Padstow, a country still loyal to Old Almekia. King Coel asks a question to Lance and his own son, Meleagant: What does it take to be a good ruler? Meleagant says authority, and Lance says trust. Because Lance answers this question correctly, King Coel abdicates in favor of Lance. Now, Lance fights to reunite the continent and take what was stolen from him.",
+    "location": "New Almekia is located in the west. New Almekia neighbors 3 countries, 2 of which are hostile. It makes a treaty with Caerleon early on which protects its southern border.",
+    "startingKnights": [
+      "Lance",
+      "Gereint",
+      "Coel",
+      "Meleagant",
+      "Carlota",
+      "Batercus",
+      "Adilicia",
+      "Brusom",
+      "Aphelia",
+      "Gilsus",
+      "Liguel",
+      "Loufal"
+    ],
+    "storyKnights": [
+      "Glauze",
+      "Halley (temporary)",
+      "Alsace"
+    ],
+    "startingCastles": [
+      "Calmary",
+      "Phazard",
+      "BaydonHill",
+      "Camelford",
+      "Gorule"
+    ],
+    "startingMana": 797,
+    "promotedMonsters": [
+      "Lv20 Salamander",
+      "Lv10 Iron Golem",
+      "Lv10 Nightmare"
+    ],
+    "strategy": "New Almekia (formerly Padstow) is a country led by the exiled Prince Lance. It is a country full of powerful Knights, and it is in a relatively favorable strategic position. Blocking off contact with Esgares is very easy. Just put strong Knights like Meleagant, Adilicia, and Coel on that border, and you'll be fine. Caerleon is your ally from the south, and Cai help may take a bite out of Esgares and Iscalio for you. On the first month, don't bother putting defenses in the lower castle, because that's Cai's territory. Lance is an annoying weakling at the beginning, but he becomes the most powerful Knight in the game towards the end. New Almekia is always a fun country to…",
+    "castles": [
+      {
+        "name": "Gorule",
+        "income": 209,
+        "summons": [
+          "Pixie",
+          "Merman",
+          "Clay Golem",
+          "Wyvern"
+        ],
+        "note": "Prevent Norgard invasions through castle Alliyrme"
+      },
+      {
+        "name": "Camelford",
+        "income": 289,
+        "summons": [
+          "Jinn",
+          "Mandrake",
+          "Gryhon",
+          "Angel"
+        ],
+        "note": "A key castle, defend it well as it prevents attacks from the Esgares Empire through castles Eorsia and Orkney."
+      },
+      {
+        "name": "Calmary",
+        "income": 405,
+        "summons": [
+          "G-Scorpion",
+          "Jinn",
+          "Centaur",
+          "Unicorn",
+          "Clay Golem",
+          "Gryhon",
+          "Dragon"
+        ],
+        "note": "High income and former captial of Padstow."
+      },
+      {
+        "name": "Phazard",
+        "income": 200,
+        "summons": [
+          "Ghoul",
+          "Merman",
+          "Giant",
+          "Hydra"
+        ],
+        "note": "A castle that is located at the east of Calmary"
+      },
+      {
+        "name": "BaydonHill",
+        "income": 239,
+        "summons": [
+          "Ghoul",
+          "Merman",
+          "Giant",
+          "Hydra"
+        ],
+        "note": "A castle that leads to Squest of Caerleon. Defending this country is extremely easy as you can seal off your terrain with two castles, Camelford"
+      }
+    ]
+  },
+  {
+    "slug": "caerleon",
+    "name": "Caerleon",
+    "ruler": "Cai",
+    "color": "Green",
+    "difficulty": "Very Easy",
+    "background": "The leader of Caerleon is Cai, the Silent Wise King. Caerleon has always been loyal to Almekia, and it forges an alliance with New Almekia at the beginning of the game. He is aided by his little sister, Merriot, a competent archer, and Dinadan, the powerful Knight Master. Cai aims to help Lance regain the throne.",
+    "location": "Caerleon is a country close to the sea in the southwest corner of the continent. It is rather isolated compared to other countries, having just a single border to defend at the beginning of the game. Caerleon establishes an alliance with New Almekia early on, leaving 2 hostile countries for him to deal with.",
+    "startingKnights": [
+      "Cai",
+      "Dinadan",
+      "Merriot",
+      "BeauArte",
+      "Shast",
+      "Janfadar",
+      "Cierra",
+      "Bilcock"
+    ],
+    "storyKnights": [
+      "Millia",
+      "Eloute",
+      "Gush",
+      "Lecarra"
+    ],
+    "startingCastles": [
+      "Linnuis",
+      "Kail",
+      "Squest",
+      "Baynock",
+      "Hervery"
+    ],
+    "startingMana": 682,
+    "promotedMonsters": [
+      "Lv10 High Centaur",
+      "Lv10 Couatl",
+      "Lv10 Triton"
+    ],
+    "strategy": "Caerleon is led by Cai, the Silent Wise King. Cai is said to be one of the most intelligent men on the continent. He has very powerful magic, making him a tough opponent. With him are Dinadan, the Knight Master, BeauArte, Cai's head adviser, and Cai's younger sister, Merriot. Together, they form a powerful group of Knights. Caerleon borders the sea, which means that it has a lot of aquatic creatures and cities. It also borders three countries, Iscalio, New Almekia, and Esgares. Early on, New Almekia and Caerleon forge an alliance, which gives Caerleon only one city to defend from the start. It has the best starting strategic position in the game, as it is free to beat the…",
+    "castles": [
+      {
+        "name": "Squest",
+        "income": 211,
+        "summons": [
+          "Merman",
+          "Lizard Man",
+          "Roc",
+          "Hydra"
+        ],
+        "note": "One of the castles in the four castles path. Leads to BaydonHill of New Almekia. Vital if is fighting against Caerleon."
+      },
+      {
+        "name": "Kail",
+        "income": 176,
+        "summons": [
+          "Ghoul",
+          "Hellhound",
+          "Wyvern"
+        ],
+        "note": "Two-castle path leading to Linnuis and Squest."
+      },
+      {
+        "name": "Linnuis",
+        "income": 469,
+        "summons": [
+          "Pixie",
+          "Jinn",
+          "Lizard Man",
+          "Centaur",
+          "Mandrake",
+          "Giant",
+          "Dragon"
+        ],
+        "note": "Captial of Caerleon with a high income and in the three castle path."
+      },
+      {
+        "name": "Baynock",
+        "income": 214,
+        "summons": [
+          "Unicorn",
+          "Gryhon",
+          "Wyvern",
+          "Dragon"
+        ],
+        "note": "The choke point of Caerleon against eastern invasions"
+      },
+      {
+        "name": "Hervery",
+        "income": 233,
+        "summons": [
+          "G-Scorpion",
+          "Centaur",
+          "Clay Golem",
+          "Angel"
+        ],
+        "note": "The castle that allows Caerleon to attack Salisbury and Xanas. Second highest income for Caerleon. Okay, now let's get started. Sent some of Rune Knights"
+      }
+    ]
+  },
+  {
+    "slug": "leonia",
+    "name": "Leonia",
+    "ruler": "Lyonesse",
+    "color": "Light Blue",
+    "difficulty": "Medium",
+    "background": "Lyonesse is the young Queen of Leonia, a country full of priests, cardinals, and other clergymen. It is located in the east. Though normally a neutral nation, Leonia declares war on Norgard early on because of Vaynard's rude behavior at a conference. Leonia doesn't have a lot of firepower, but Lyonesse and her childhood friend Kiloph want to bring peace to the continent.",
+    "location": "Leonia is located in the eastern part of Forsena. Leonia's southernmost city (the one that borders Iscalio) is easily blocked off due to a narrow mountain pass. Just stick a bunch of monsters in there to block the pass off, and its impregnable. If you do this, invading Norgard shouldn't be too much of a problem.",
+    "startingKnights": [
+      "Lyonesse",
+      "Kiloph",
+      "Paternus",
+      "Asmit",
+      "Chantail",
+      "Raizen",
+      "Filo",
+      "Sophia",
+      "Isfas",
+      "Charlene",
+      "Langueborg"
+    ],
+    "storyKnights": [
+      "Baleen",
+      "Galonwand",
+      "Georg"
+    ],
+    "startingCastles": [
+      "Tallas",
+      "Kelilauns",
+      "Damas",
+      "Whisland",
+      "Glume",
+      "Hadrian"
+    ],
+    "startingMana": 797,
+    "promotedMonsters": [
+      "Lv10 HolyGriff",
+      "Lv10 Phoenix",
+      "Lv10 Pegasus"
+    ],
+    "strategy": "Leonia is a holy country located in East Forsena. Led by the young Queen Lyonesse, Leonia houses a lot of Monks and Priests. It borders Norgard and Iscalio. Lyonesse declares war on Norgard early on, and Iscalio is at war with the world. Leonia is the only country that does not border Esgares. This gives them a slight advantage, because it does not have to worry about early assaults from Cador and Zemeckis until later. Most Leonian castles can make holy element monsters, such as Unicorns, Angels, and Gryphons. Offensively, it is not in a very favorable strategic position. However, it is rather easy to defend. When starting out, I recommend that you keep a strong force to keep Iscalio…",
+    "castles": [
+      {
+        "name": "Damas",
+        "income": 201,
+        "summons": [
+          "G-Scorpion",
+          "Jinn",
+          "Centaur",
+          "Gryhon"
+        ],
+        "note": "Prevent Norgard invasions from the north"
+      },
+      {
+        "name": "Whislind",
+        "income": 226,
+        "summons": [
+          "Unicorn",
+          "Clay Golem",
+          "Giant",
+          "Roc"
+        ],
+        "note": "A castle in three-castle path. Provides route to Tallas and Damas."
+      },
+      {
+        "name": "Keliluans",
+        "income": 195,
+        "summons": [
+          "Merman",
+          "Lizard Man",
+          "Wyvern",
+          "Roc"
+        ],
+        "note": "A castle in two-castle path. Provides route to Tallas and Damas."
+      },
+      {
+        "name": "Tallas",
+        "income": 391,
+        "summons": [
+          "Pixie",
+          "Jinn",
+          "Centaur",
+          "Unicorn",
+          "Mandrake",
+          "Gryhon",
+          "Angel"
+        ],
+        "note": "Lowest income gaining capital, but the income is acceptable."
+      },
+      {
+        "name": "Glume",
+        "income": 213,
+        "summons": [
+          "Pixie",
+          "Lizard Man",
+          "Gryhon",
+          "Dragon"
+        ],
+        "note": "The backbone of Leonia as the only castle that summons Dragon"
+      },
+      {
+        "name": "Hadrian",
+        "income": 249,
+        "summons": [
+          "Jinn",
+          "Unicorn",
+          "Clay Golem",
+          "Roc"
+        ],
+        "note": "Prevent Iscalio invasions from Asten. Station all your forces at Damas, Glume and Hadrian. At the fourth month, Lyoneese will meet Vaynard and Leonia will"
+      }
+    ]
+  },
+  {
+    "slug": "norgard",
+    "name": "Norgard",
+    "ruler": "Vaynard",
+    "color": "Blue",
+    "difficulty": "Hard",
+    "background": "Iscalio is a very chaotic country. Led by the Madman, Dryst, no",
+    "location": "Iscalio is in the southeastern corner of the map. It is in a",
+    "startingKnights": [
+      "Vaynard",
+      "Brangien",
+      "Guinglain",
+      "Yvain",
+      "Palomides",
+      "Roadbull",
+      "Elaine",
+      "Zerafin",
+      "Faticia",
+      "Ector",
+      "Noie",
+      "Kirkmond",
+      "Dillard"
+    ],
+    "storyKnights": [
+      "Morholt and Luintail"
+    ],
+    "startingCastles": [
+      "Flogeru (Capital)",
+      "Kardiff",
+      "Senadon",
+      "Humber",
+      "Jukes",
+      "Listinoise",
+      "Alliryme"
+    ],
+    "startingMana": 1265,
+    "promotedMonsters": [
+      "2 Lv1 White Dragons",
+      "1 Lv10 Efreeti"
+    ],
+    "strategy": "Norgard is a country to the north, where the harsh snows make the Knights who live there very tough and hardy. It is led by the White Wolf, Vaynard, who gained the throne after King Doremiditt died. Princess Brangien, Doremiditt's daughter, is angry about this, and she holds a large grudge against Vaynard. As a whole, Norgard is very strong. It has good Knights who have pretty high levels. However, it has several border cities, so it needs all the Knights that it can get. Make sure to win your first battle, so that you can get Luintail quickly. Morholt should join shortly afterwards. Fortunately, people who play Norgard shouldn't have too much trouble defending their borders, because its Knights…",
+    "castles": [
+      {
+        "name": "Alliryme",
+        "income": 225,
+        "summons": [
+          "Jinn",
+          "Unicorn",
+          "Clay Golem",
+          "Dragon"
+        ],
+        "note": "Prevent New Almekia's invasions from Gorule."
+      },
+      {
+        "name": "Kardiff",
+        "income": 196,
+        "summons": [
+          "Ghoul",
+          "Giant",
+          "Wyvern"
+        ],
+        "note": "An important castle. In hot soup, if this castle is occupied by an enemy. 5-castle path."
+      },
+      {
+        "name": "Senadon",
+        "income": 234,
+        "summons": [
+          "G-Scorpion",
+          "Centaur",
+          "Unicorn",
+          "Roc"
+        ],
+        "note": "Another key castle in the northern terrain. 4-castle path."
+      },
+      {
+        "name": "Flogeru",
+        "income": 439,
+        "summons": [
+          "G-Scorpion",
+          "Jinn",
+          "Lizard Man",
+          "Hellhound",
+          "Giant",
+          "Wyvern",
+          "Dragon"
+        ],
+        "note": "Captial of Norgard. Valuble for northern conquests."
+      },
+      {
+        "name": "Listinoise",
+        "income": 231,
+        "summons": [
+          "Ghoul",
+          "Hellhound",
+          "Roc",
+          "Demon"
+        ],
+        "note": "Choke point for Norgard, prvent Esgares' invasion through Orkney."
+      },
+      {
+        "name": "Jukes",
+        "income": 216,
+        "summons": [
+          "Pixie",
+          "Lizard Man",
+          "Gryhon",
+          "Dragon"
+        ],
+        "note": "This castle is separated from Lidney by a bridge."
+      },
+      {
+        "name": "Humber",
+        "income": 207,
+        "summons": [
+          "G-Scorpion",
+          "Merman",
+          "Hellhound",
+          "Hydra"
+        ],
+        "note": "This castle prevents invasions from Leonia. Firstly, move your Rune Knights/leaders around the castles located at the borders, so that there are at least 3"
+      }
+    ]
+  },
+  {
+    "slug": "iscalio",
+    "name": "Iscalio",
+    "ruler": "Dryst",
+    "color": "",
+    "difficulty": "",
+    "background": "",
+    "location": "",
+    "startingKnights": [
+      "Dryst",
+      "Iria",
+      "Camden",
+      "Ulster",
+      "Bagdemagus",
+      "Gallo",
+      "Hula",
+      "Teath",
+      "Daffy",
+      "Miguel",
+      "Lucia"
+    ],
+    "storyKnights": [
+      "0"
+    ],
+    "startingCastles": [
+      "Xanas",
+      "Asten",
+      "Letishnote",
+      "Bronceliande",
+      "Caelsent",
+      "Lothian"
+    ],
+    "startingMana": 797,
+    "promotedMonsters": [
+      "Lv20 Bahamut",
+      "Lv10 Gigas"
+    ],
+    "strategy": "Iscalio is a rather unpredictable country located in the southeast. It is led by the great and mighty Dryst, who is a nutter. It's never boring there. With clowns for Knights and an insane leader with a creepy grin plastered on his face, Iscalio probably has the most interesting assortment of Knights in the game. Aside from its Knights, there isn't much to say about Iscalio. Beginning players probably should not try Iscalio first. Iscalio is not in a good strategic position for offense. It is in an incredible defensive position, though. It is blocked off with two castles, but there aren't enough powerful Knights to launch an effective offensive and make good border patrols. I had Bagdemagus, Camden, and…",
+    "castles": [
+      {
+        "name": "Xanas",
+        "income": 236,
+        "summons": [
+          "Pixie",
+          "Mandrake",
+          "Clay Golem",
+          "Dragon"
+        ],
+        "note": "Three castle path. This castle is the choke point for Iscalio. Prevent attacks from Esgares and Caerleon."
+      },
+      {
+        "name": "Asten",
+        "income": 203,
+        "summons": [
+          "G-Scorpion",
+          "Jinn",
+          "Centaur",
+          "Giant"
+        ],
+        "note": "Another three-castle path. This castle is another choke point and prevent attacks from Leonia and Esgares."
+      },
+      {
+        "name": "Letishnote",
+        "income": 208,
+        "summons": [
+          "Jinn",
+          "Merman",
+          "Unicorn",
+          "Giant"
+        ],
+        "note": "A two-castle path that leads to Xanas and Caelsent."
+      },
+      {
+        "name": "Bronceliande",
+        "income": 253,
+        "summons": [
+          "Pixie",
+          "Hellhound",
+          "Mandrake",
+          "Demon"
+        ],
+        "note": "A two-castle path, that leads to Asten and Caelsent."
+      },
+      {
+        "name": "Caelsent",
+        "income": 424,
+        "summons": [
+          "Ghoul",
+          "Lizard Man",
+          "Centaur",
+          "Hellhound",
+          "Mandrake",
+          "Wyvern",
+          "Roc"
+        ],
+        "note": "Captial of Iscalio. High income make it worth to defend. It is the core of Iscalio."
+      },
+      {
+        "name": "Lothian",
+        "income": 202,
+        "summons": [],
+        "note": "A backyard castle, no importance in geographical position. Firstly, take a strike at Hadrian at Leonia and attack with 2 parties. Stationed a party for"
+      }
+    ]
+  },
+  {
+    "slug": "esgares-empire",
+    "name": "Esgares Empire",
+    "ruler": "Zemeckis",
+    "color": "",
+    "difficulty": "",
+    "background": "",
+    "location": "",
+    "startingKnights": [
+      "Zemeckis",
+      "Esmeree",
+      "Cador",
+      "Ivan",
+      "MelTorefas",
+      "Soleil",
+      "Esclados",
+      "Shiraha",
+      "Paradoll",
+      "Roecod",
+      "Fiel",
+      "Ranguinus",
+      "Gish",
+      "Eniende",
+      "Castor",
+      "Mira",
+      "Millet",
+      "Irvin"
+    ],
+    "storyKnights": [],
+    "startingCastles": [
+      "Logres",
+      "Lidney",
+      "Fato",
+      "Toria",
+      "Dilworth",
+      "Cadbury",
+      "Orkney",
+      "Eorsia",
+      "Oltroute",
+      "Salisbury",
+      "Karnabone"
+    ],
+    "startingMana": 833,
+    "promotedMonsters": [
+      "Lv10 Tiamat",
+      "3 Lv10 Fenrirs",
+      "Lv20 Vampire Lord"
+    ],
+    "strategy": "",
+    "castles": [
+      {
+        "name": "Lidney",
+        "income": 301,
+        "summons": [
+          "Merman",
+          "Lizard Man",
+          "Clay Golem",
+          "Wyvern",
+          "Hydra"
+        ],
+        "note": "Highest income amongst all non-captials. Greatly weaken Esgares when conquered."
+      },
+      {
+        "name": "Orkney",
+        "income": 227,
+        "summons": [
+          "Pixie",
+          "Centaur",
+          "Hellhound",
+          "Dragon"
+        ],
+        "note": "A key castle for defeating Esgares Empire. Five castle path. Prevent attacks from New Almekia and Norgard"
+      },
+      {
+        "name": "Eorsia",
+        "income": 202,
+        "summons": [
+          "Pixie",
+          "Lizard Man",
+          "Unicorn",
+          "Giant",
+          "Wyvern"
+        ],
+        "note": "A castle that connects to Orkney and Oltroute"
+      },
+      {
+        "name": "Toria",
+        "income": 215,
+        "summons": [
+          "Pixie",
+          "Mandrake",
+          "Unicorn",
+          "Dragon"
+        ],
+        "note": "One of the best summoning castles. Important geographical site which leads to the 3 castles found in the center of Esgares."
+      },
+      {
+        "name": "Salisbury",
+        "income": 183,
+        "summons": [
+          "G-Scorpion",
+          "Giant",
+          "Wyvern"
+        ],
+        "note": "Low income, but great geographical site for defeating Esgares when playing as Caerleon or Iscalio"
+      },
+      {
+        "name": "Karnabone",
+        "income": 147,
+        "summons": [
+          "Ghoul",
+          "Centaur",
+          "Hellhound",
+          "Clay Golem"
+        ],
+        "note": "Connects Salisbury and Toria, fastest route to Toria."
+      },
+      {
+        "name": "Cadbury",
+        "income": 236,
+        "summons": [
+          "G-Scorpion",
+          "Lizard Man",
+          "Dragon",
+          "Angel"
+        ],
+        "note": "Great and ideal castle, leading a path to Orkney, Logres and Lidney."
+      },
+      {
+        "name": "Dilworth",
+        "income": 181,
+        "summons": [
+          "G-Scorpion",
+          "Hellhound",
+          "Giant",
+          "Gryhon"
+        ],
+        "note": "3-castle path leading to Logres, Toria and Orkney."
+      },
+      {
+        "name": "Fato",
+        "income": 221,
+        "summons": [
+          "Ghoul",
+          "G-Scorpion",
+          "Roc",
+          "Demon"
+        ],
+        "note": "Castle that connects Lidney and Toria"
+      },
+      {
+        "name": "Logres",
+        "income": 452,
+        "summons": [
+          "G-Scorpion",
+          "Jinn",
+          "Clay Golem",
+          "Giant",
+          "Gryhon",
+          "Wyvern",
+          "Dragon"
+        ],
+        "note": "Highest income recieving castle in game. Central position of Esgares. Former captial of Almekia."
+      }
+    ]
+  }
+]
