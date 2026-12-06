@@ -5,6 +5,7 @@ import Link from "next/link";
 import { navGroups } from "@/lib/navigation";
 import { Icon } from "@/components/Icon";
 import { SearchDialog } from "@/components/SearchDialog";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 export function SiteHeader() {
   const [searchOpen, setSearchOpen] = useState(false);
@@ -48,6 +49,7 @@ export function SiteHeader() {
           </Link>
 
           <div className="ml-auto flex items-center gap-2">
+            <ThemeToggle />
             <button
               onClick={() => setSearchOpen(true)}
               className="flex items-center gap-2 rounded-md border border-amber-200/15 bg-white/[0.03] px-3 py-2 text-xs text-parchment-dim transition hover:border-amber-300/40 hover:text-parchment"
