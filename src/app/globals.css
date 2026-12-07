@@ -39,6 +39,12 @@
   --shadow-panel: 0 1px 0 rgba(255, 255, 255, 0.02) inset;
   --selection-bg: rgba(216, 173, 90, 0.3);
   --selection-text: #fff;
+  --el-red: #e2695f;
+  --el-blue: #6fa8dc;
+  --el-green: #7bc47f;
+  --el-white: #ece6d8;
+  --el-black: #8d7fa8;
+  --el-neutral: #9e947f;
 }
 
 /* ---------- Light ---------- */
@@ -61,6 +67,12 @@
   --shadow-panel: 0 1px 2px rgba(74, 55, 26, 0.08);
   --selection-bg: rgba(154, 107, 31, 0.22);
   --selection-text: #2b2419;
+  --el-red: #b23b2f;
+  --el-blue: #2d6394;
+  --el-green: #3f7a45;
+  --el-white: #a89a7e;
+  --el-black: #5b4b7a;
+  --el-neutral: #8c7c65;
 }
 
 html {

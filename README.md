@@ -8,8 +8,10 @@ This is a real, multi-page wiki — not a redirect or a frame around GameFAQs. I
 
 - **Dedicated pages** for every nation (with castle income, summons and notes), 99 Rune Knights (starting and level-30 stats), 57 monsters, 46 classes, 30 spells, 117 items and 61 quests/events.
 - **Fast local search** across every entry — press <kbd>⌘K</kbd> / <kbd>Ctrl+K</kbd>. Nothing is sent to a server.
-- **Responsive layout** with a desktop sidebar, mobile navigation, breadcrumbs, dark fantasy theme.
+- **Light and dark themes** with a one-click toggle in the header, saved to `localStorage` and defaulting to your system preference.
+- **Responsive layout** with a desktop sidebar, mobile navigation and breadcrumbs.
 - **Static-first Next.js** build: all content ships as static data, so the site works without a backend.
+- **Fully offline data.** Every entry ships as local JSON/TypeScript in the build. No API calls, CDN, fonts, images or analytics at runtime — only the optional attribution links on the Sources page point to the web.
 - **No assets, no tracking, no ads.** The game's artwork was not reused; the interface uses CSS and inline SVG icons only. Assets are optional and none are bundled, which keeps the repository clean and safe to publish.
 
 ## Tech stack
@@ -33,6 +35,15 @@ Production build:
 npm run build
 npm start
 ```
+
+### Themes
+
+The header has a theme toggle (sun / moon icon). It switches between a dark "ink" palette and a light "parchment" palette.
+
+- The choice is saved in `localStorage` under `forsena-theme`.
+- On a first visit, the site follows your OS `prefers-color-scheme` setting (dark if unset).
+- An inline script applies the theme before render, so there is no flash of the wrong palette.
+- Theme colors live as CSS variables in `src/app/globals.css`; Tailwind tokens (`bg-ink-*`, `text-parchment`, `text-gold-*`, etc.) point at those variables, so every page and component switches together. Element marker colors are themed too.
 
 Optional: set `NEXT_PUBLIC_REPO_URL` to your repository URL to show a GitHub link in the header.
 

@@ -19,13 +19,14 @@ export const nations = nationsJson as Nation[];
 export const quests = questsJson as Quest[];
 export const sources = sourcesJson as Source[];
 
+// Theme-aware element colors (CSS variables defined in globals.css).
 export const elementColors: Record<string, string> = {
-  Red: "#e2695f",
-  Blue: "#6fa8dc",
-  Green: "#7bc47f",
-  White: "#ece6d8",
-  Black: "#8d7fa8",
-  Neutral: "#9e947f",
+  Red: "var(--el-red)",
+  Blue: "var(--el-blue)",
+  Green: "var(--el-green)",
+  White: "var(--el-white)",
+  Black: "var(--el-black)",
+  Neutral: "var(--el-neutral)",
 };
 
 export function nationHref(slug: string) {
