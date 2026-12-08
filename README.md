@@ -11,6 +11,7 @@ This is a real, multi-page wiki — not a redirect or a frame around GameFAQs. I
 - **Light and dark themes** with a one-click toggle in the header, saved to `localStorage` and defaulting to your system preference.
 - **Responsive layout** with a desktop sidebar, mobile navigation and breadcrumbs.
 - **Static-first Next.js** build: all content ships as static data, so the site works without a backend.
+- **Source-checked mechanics.** Element, status and battle rules are cross-checked against the original North American instruction manual, and conflicting FAQ numbers are labeled rather than guessed.
 - **Fully offline data.** Every entry ships as local JSON/TypeScript in the build. No API calls, CDN, fonts, images or analytics at runtime — only the optional attribution links on the Sources page point to the web.
 - **No assets, no tracking, no ads.** The game's artwork was not reused; the interface uses CSS and inline SVG icons only. Assets are optional and none are bundled, which keeps the repository clean and safe to publish.
 
@@ -83,7 +84,11 @@ All game data was adapted from these community documents. The original guides we
 | [Monster FAQ (3752)](https://gamefaqs.gamespot.com/ps/196820-brigandine/faqs/3752) | Stewart Vachal | Monster data |
 | [Quests FAQ (3753)](https://gamefaqs.gamespot.com/ps/196820-brigandine/faqs/3753) | Anthony Nguyen (Luxion) | Quests |
 | [Recruitment Guide (58962)](https://gamefaqs.gamespot.com/ps/196820-brigandine/faqs/58962) | Leland3 | Recruitment, secret classes, Esgares |
+| [North American Instruction Manual](https://archive.org/details/Brigandine) | Atlus USA (publisher) | Primary source for Rune Power/Area, element rules, abnormal statuses, terrain and battle rules |
+| [Brigandine Wiki](https://brigandine.fandom.com/wiki/Brigandine:_The_Legend_of_Forsena) | Brigandine Wiki contributors | Monster stats, class data, status effects, developer credits, manual quotations |
 | [Brigandine (video game)](https://en.wikipedia.org/wiki/Brigandine_(video_game)) | Wikipedia contributors | Overview, gameplay summary, plot, Grand Edition |
+
+The two additions above are **game-specific only**. The instruction manual is a primary source published with the game. The Fandom wiki is a community wiki: its character and monster entries were cross-checked against the GameFAQs data before anything was used here (for example, Lance's starting stats and the Angel's Rune Cost/movement matched exactly). Where the manual and an older FAQ disagree on elemental multipliers, both are presented with their source rather than silently merged.
 
 The full list, with archive links and exactly what was taken from each document, is also available in the app at `/sources`.
 

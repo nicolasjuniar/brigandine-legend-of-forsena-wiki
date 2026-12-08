@@ -21,6 +21,13 @@ export default function SourcesPage() {
           would like changes, open an issue in the project repository.
         </p>
         <p>
+          The North American instruction manual is a primary source shipped with the game. The Brigandine
+          Wiki is a community resource: its entries were cross-checked against the GameFAQs data before use
+          (Lance&apos;s starting stats and the Angel&apos;s Rune Cost and movement matched exactly). Where
+          the manual and an older FAQ give different elemental multipliers, both figures are shown with
+          their source instead of being merged into one untraceable number.
+        </p>
+        <p>
           Brigandine and Forsena are trademarks of their respective owners. This is a non-commercial,
           fan-made reference project.
         </p>

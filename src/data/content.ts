@@ -45,13 +45,16 @@ export const content: Record<string, ContentPage> = {
         paragraphs: [
           "There are five elements: red, blue, green, white and black. Red and blue oppose each other, and white and black oppose each other; green has no opposing element. Hitting an opposing element applies a multiplier based on how many spheres of that element the attacker has (about 1.25x, 1.33x or 1.41x for one, two or three spheres).",
           "Hitting a unit that shares your element reduces damage according to the target's sphere count (about 0.76x, 0.67x or 0.56x). Opposing and same-element bonuses can cancel each other out. The strength of a spell's element also varies; Divine Ray is three white, while Holy Word is two white, for example.",
+          "The original North American instruction manual describes three levels per element, shown as colored spheres on the status screen: an attack against an opposing element adds 20% damage with two spheres or 30% with three, while an attack from a matching element is reduced by 20% or 30%. The more detailed multipliers above come from the character FAQ, which notes that some of its mechanics were documented for Grand Edition and may differ from the original release.",
         ],
       },
       {
         heading: "Status effects and quests",
         paragraphs: [
           "Status success is based on the caster's INT plus a base status chance minus the target's INT. Friendly statuses such as Protect, Power, Flight, Accel, Halo and React always succeed. Some classes and monsters have innate status resistance.",
-          "Quests take a knight out of action for an unpredictable number of months. They can yield items, stat boosts, monsters, or even new knights, but they also leave your borders exposed. Sent a spare knight, not your ruler.",
+          "The instruction manual gives the original status rules: a petrified unit cannot act and has DEF 150, and only Cure removes the condition; poison removes one eighth of the unit's HP per turn, up to 199 HP total; a charmed unit attacks its own allies and earns no experience while doing so; silence blocks magic; and statuses clear when the unit leaves the battle map.",
+          "Units standing on a castle recover 100 HP per turn. A Rune Knight reduced to 0 HP retreats to the nation's capital and must skip one turn, while monsters left behind become the winner's monsters.",
+          "Quests take a knight out of action for an unpredictable number of months. They can yield items, stat boosts, monsters, or even new knights, but they also leave your borders exposed. Send a spare knight, not your ruler.",
         ],
         note: "Some mechanical details were documented for Brigandine: Grand Edition and may differ slightly in the original PlayStation release.",
       },
@@ -80,6 +83,13 @@ export const content: Record<string, ContentPage> = {
         heading: "Bulnoil and the truth",
         paragraphs: [
           "Rumors point to a magician named Bulnoil as the force behind the unrest. Knights encountered on quests and in conversation gradually reveal that the war has deeper roots than a simple succession dispute, and that Cador's role is more significant than it first appeared.",
+        ],
+      },
+      {
+        heading: "Development and credits",
+        paragraphs: [
+          "Hearty Robin developed Brigandine, with Yoichi Kawade as director, designer and lead programmer. The music was composed by Yumiko Mori, Atsushi Noguchi and Yusuke Yada. Atlus published the game in North America in November 1998.",
+          "The game's credits also list Kimiaki Saito and Satoshi Matsui as planners and character designer Yukitoshi Hotani. The full staff list is transcribed on the community wiki credited on the Sources page, which also hosts manual scans and quotes from the in-game 'Records of History'.",
         ],
         note: "A full game script is available from the archived GameFAQs collection listed on the Sources page.",
       },

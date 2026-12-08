@@ -110,6 +110,26 @@
     "usedFor": ["Recruitment", "Secret classes", "Esgares"]
   },
   {
+    "id": "manual-us",
+    "title": "Brigandine: The Legend of Forsena — North American Instruction Manual",
+    "author": "Atlus USA (publisher)",
+    "version": "US retail manual",
+    "date": "1998-11-13",
+    "url": "https://archive.org/details/Brigandine",
+    "archiveUrl": null,
+    "usedFor": ["Rune Power and Rune Area", "Element rules", "Abnormal statuses", "Terrain effects", "Battle rules", "Party limits"]
+  },
+  {
+    "id": "fandom-wiki",
+    "title": "Brigandine Wiki (community wiki)",
+    "author": "Brigandine Wiki contributors",
+    "version": null,
+    "date": "2025-11-24",
+    "url": "https://brigandine.fandom.com/wiki/Brigandine:_The_Legend_of_Forsena",
+    "archiveUrl": "https://web.archive.org/web/20251124230245/https://brigandine.fandom.com/wiki/Brigandine:_The_Legend_of_Forsena",
+    "usedFor": ["Monster stats", "Class data", "Status effects", "Developer credits", "Primary-source manual quotations"]
+  },
+  {
     "id": "wikipedia",
     "title": "Brigandine (video game)",
     "author": "Wikipedia contributors",

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { classes, items, knights, monsters, nations, quests, spells } from "@/lib/data";
+import { classes, items, knights, monsters, nations, quests, sources, spells } from "@/lib/data";
 import { Icon } from "@/components/Icon";
 
 const features = [
@@ -19,7 +19,7 @@ const stats = [
   { label: "Items", value: items.length },
   { label: "Quests", value: quests.length },
   { label: "Nations", value: nations.length },
-  { label: "Sources", value: 12 },
+  { label: "Sources", value: sources.length },
 ];
 
 export default function HomePage() {
